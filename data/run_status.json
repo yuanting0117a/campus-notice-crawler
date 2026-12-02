@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-01T10:54:15.910362+00:00",
+  "run_at": "2026-12-02T09:01:22.189514+00:00",
   "events": [
     {
       "source": "圖書館活動",
@@ -16,7 +16,7 @@
     {
       "source": "研習暨演講活動",
       "status": "ok",
-      "count": 24,
+      "count": 22,
       "error": null
     },
     {
@@ -27,19 +27,19 @@
     },
     {
       "source": "生涯發展與實習",
-      "status": "ok",
+      "status": "stale_previous_data",
       "count": 5,
       "error": null
     },
     {
       "source": "國際交流與交換",
-      "status": "ok",
+      "status": "stale_previous_data",
       "count": 2,
       "error": null
     },
     {
       "source": "宿舍公告",
-      "status": "ok",
+      "status": "stale_previous_data",
       "count": 5,
       "error": null
     },
@@ -59,9 +59,9 @@
   "scholarships": [
     {
       "source": "獎學金",
-      "status": "ok",
-      "count": 107,
-      "error": null,
+      "status": "error",
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='www.osa.nchu.edu.tw', port=443): Max retries exceeded with url: /osa/laa/sys/modules/osa_scholarship/index.html (Caused by NameResolutionError(\"HTTPSConnection(host='www.osa.nchu.edu.tw', port=443): Failed to resolve 'www.osa.nchu.edu.tw' ([Errno -3] Temporary failure in name resolution)\"))",
       "warnings": [],
       "detail_pages_fetched": null,
       "internal_categories_crawled": null,
