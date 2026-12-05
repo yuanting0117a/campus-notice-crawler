@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:12:19.176491+00:00",
+  "updated_at": "2026-12-05T23:14:57.757048+00:00",
   "timezone": "Asia/Taipei",
   "policy": "不去重；來源失敗時保留上次成功資料；原文優先於摘要。",
   "sources": [
     {
       "source": "圖書館活動",
       "status": "empty",
-      "checked_at": "2026-12-05T17:11:40.070081+00:00",
+      "checked_at": "2026-12-05T23:14:26.623500+00:00",
       "count": 0,
       "records": []
     },
     {
       "source": "自主學習活動",
       "status": "error",
-      "checked_at": "2026-12-05T17:11:43.083784+00:00",
+      "checked_at": "2026-12-05T23:14:29.013884+00:00",
       "count": 0,
       "records": [],
       "error": "HTTPSConnectionPool(host='selfstudy.nchu.edu.tw', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
@@ -22,7 +22,7 @@
     {
       "source": "研習暨演講活動",
       "status": "ok",
-      "checked_at": "2026-12-05T17:11:43.863374+00:00",
+      "checked_at": "2026-12-05T23:14:29.568094+00:00",
       "count": 17,
       "records": [
         {
@@ -49,42 +49,11 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.064019+00:00",
+          "last_checked": "2026-12-05T23:14:30.533101+00:00",
           "list_text": "活動時間：2026/10/15 09:00 至 2026/12/24 17:00\n報名期間：2026/08/06 09:00 至 2026/12/24 17:00\n名額資訊：人數上限： 300 已報名人數： 31 待審核人數： 0",
           "event_time": "2026/10/15 09:00 至 2026/12/24 17:00",
           "registration_time": "2026/08/06 09:00 至 2026/12/24 17:00",
           "participant_info": "人數上限： 300 已報名人數： 31 待審核人數： 0"
-        },
-        {
-          "source": "研習暨演講活動",
-          "title": "12月8日教職員工法律諮詢服務(線上)",
-          "url": "https://psfcost.nchu.edu.tw/registration/index/actlist.jsp",
-          "full_text": "活動時間：2026/12/08 09:00 至 2026/12/08 12:00\n報名期間：2026/11/23 00:00 至 2026/12/07 10:00\n名額資訊：人數上限： 10 已報名人數： 1 待審核人數： 0",
-          "summary": "活動時間：2026/12/08 09:00 至 2026/12/08 12:00\n報名期間：2026/11/23 00:00 至 2026/12/07 10:00\n名額資訊：人數上限： 10 已報名人數： 1 待審核人數： 0",
-          "summary_type": "規則式重點摘錄（保留完整原文供核對）",
-          "dates_found": [
-            "2026/12/08",
-            " 2026/12/08",
-            "2026/11/23",
-            " 2026/12/07",
-            "2026/12/07"
-          ],
-          "audience_hints": [],
-          "registration_links": [
-            {
-              "title": "活動列表",
-              "url": "https://psfcost.nchu.edu.tw/registration/index/actlist.jsp"
-            }
-          ],
-          "attachments": [],
-          "important_notes": [
-            "審核"
-          ],
-          "last_checked": "2026-12-05T17:11:45.064213+00:00",
-          "list_text": "活動時間：2026/12/08 09:00 至 2026/12/08 12:00\n報名期間：2026/11/23 00:00 至 2026/12/07 10:00\n名額資訊：人數上限： 10 已報名人數： 1 待審核人數： 0",
-          "event_time": "2026/12/08 09:00 至 2026/12/08 12:00",
-          "registration_time": "2026/11/23 00:00 至 2026/12/07 10:00",
-          "participant_info": "人數上限： 10 已報名人數： 1 待審核人數： 0"
         },
         {
           "source": "研習暨演講活動",
@@ -111,11 +80,42 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.064393+00:00",
+          "last_checked": "2026-12-05T23:14:30.533236+00:00",
           "list_text": "活動時間：2026/12/08 09:00 至 2026/12/08 11:00\n報名期間：2026/10/08 08:00 至 2026/12/03 17:00\n名額資訊：人數上限： 40 已報名人數： 0 待審核人數： 0",
           "event_time": "2026/12/08 09:00 至 2026/12/08 11:00",
           "registration_time": "2026/10/08 08:00 至 2026/12/03 17:00",
           "participant_info": "人數上限： 40 已報名人數： 0 待審核人數： 0"
+        },
+        {
+          "source": "研習暨演講活動",
+          "title": "12月8日教職員工法律諮詢服務(線上)",
+          "url": "https://psfcost.nchu.edu.tw/registration/index/actlist.jsp",
+          "full_text": "活動時間：2026/12/08 09:00 至 2026/12/08 12:00\n報名期間：2026/11/23 00:00 至 2026/12/07 10:00\n名額資訊：人數上限： 10 已報名人數： 1 待審核人數： 0",
+          "summary": "活動時間：2026/12/08 09:00 至 2026/12/08 12:00\n報名期間：2026/11/23 00:00 至 2026/12/07 10:00\n名額資訊：人數上限： 10 已報名人數： 1 待審核人數： 0",
+          "summary_type": "規則式重點摘錄（保留完整原文供核對）",
+          "dates_found": [
+            "2026/12/08",
+            " 2026/12/08",
+            "2026/11/23",
+            " 2026/12/07",
+            "2026/12/07"
+          ],
+          "audience_hints": [],
+          "registration_links": [
+            {
+              "title": "活動列表",
+              "url": "https://psfcost.nchu.edu.tw/registration/index/actlist.jsp"
+            }
+          ],
+          "attachments": [],
+          "important_notes": [
+            "審核"
+          ],
+          "last_checked": "2026-12-05T23:14:30.533362+00:00",
+          "list_text": "活動時間：2026/12/08 09:00 至 2026/12/08 12:00\n報名期間：2026/11/23 00:00 至 2026/12/07 10:00\n名額資訊：人數上限： 10 已報名人數： 1 待審核人數： 0",
+          "event_time": "2026/12/08 09:00 至 2026/12/08 12:00",
+          "registration_time": "2026/11/23 00:00 至 2026/12/07 10:00",
+          "participant_info": "人數上限： 10 已報名人數： 1 待審核人數： 0"
         },
         {
           "source": "研習暨演講活動",
@@ -142,7 +142,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.064558+00:00",
+          "last_checked": "2026-12-05T23:14:30.533473+00:00",
           "list_text": "活動時間：2026/12/08 14:00 至 2026/12/08 15:00\n報名期間：2026/11/23 00:00 至 2026/12/07 10:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 4",
           "event_time": "2026/12/08 14:00 至 2026/12/08 15:00",
           "registration_time": "2026/11/23 00:00 至 2026/12/07 10:00",
@@ -173,7 +173,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.064725+00:00",
+          "last_checked": "2026-12-05T23:14:30.533581+00:00",
           "list_text": "活動時間：2026/12/08 17:30 至 2026/12/08 20:00\n報名期間：2026/11/10 09:10 至 2026/12/07 16:00\n名額資訊：人數上限： 20 已報名人數： 20 待審核人數： 0",
           "event_time": "2026/12/08 17:30 至 2026/12/08 20:00",
           "registration_time": "2026/11/10 09:10 至 2026/12/07 16:00",
@@ -202,7 +202,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.064909+00:00",
+          "last_checked": "2026-12-05T23:14:30.533687+00:00",
           "list_text": "活動時間：2026/12/09 15:00 至 2026/12/09 17:00\n報名期間：2026/11/17 09:00 至 2026/12/09 17:00\n名額資訊：人數上限： 100 已報名人數： 0 待審核人數： 0",
           "event_time": "2026/12/09 15:00 至 2026/12/09 17:00",
           "registration_time": "2026/11/17 09:00 至 2026/12/09 17:00",
@@ -233,7 +233,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.065080+00:00",
+          "last_checked": "2026-12-05T23:14:30.533796+00:00",
           "list_text": "活動時間：2026/12/11 10:00 至 2026/12/11 11:30\n報名期間：2026/11/01 00:00 至 2026/12/09 00:00\n名額資訊：人數上限： 150 已報名人數： 115 待審核人數： 0",
           "event_time": "2026/12/11 10:00 至 2026/12/11 11:30",
           "registration_time": "2026/11/01 00:00 至 2026/12/09 00:00",
@@ -264,7 +264,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.065244+00:00",
+          "last_checked": "2026-12-05T23:14:30.533902+00:00",
           "list_text": "活動時間：2026/12/11 12:10 至 2026/12/11 13:10\n報名期間：2026/11/20 00:00 至 2026/12/03 12:00\n名額資訊：人數上限： 15 已報名人數： 0 待審核人數： 2",
           "event_time": "2026/12/11 12:10 至 2026/12/11 13:10",
           "registration_time": "2026/11/20 00:00 至 2026/12/03 12:00",
@@ -295,7 +295,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.065410+00:00",
+          "last_checked": "2026-12-05T23:14:30.534012+00:00",
           "list_text": "活動時間：2026/12/12 08:50 至 2026/12/12 16:30\n報名期間：2026/11/10 09:21 至 2026/12/04 16:00\n名額資訊：人數上限： 40 已報名人數： 40 待審核人數： 0",
           "event_time": "2026/12/12 08:50 至 2026/12/12 16:30",
           "registration_time": "2026/11/10 09:21 至 2026/12/04 16:00",
@@ -326,7 +326,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.065572+00:00",
+          "last_checked": "2026-12-05T23:14:30.534114+00:00",
           "list_text": "活動時間：2026/12/15 14:00 至 2026/12/15 17:00\n報名期間：2026/12/01 11:00 至 2026/12/08 17:00\n名額資訊：人數上限： 40 已報名人數： 2 待審核人數： 1",
           "event_time": "2026/12/15 14:00 至 2026/12/15 17:00",
           "registration_time": "2026/12/01 11:00 至 2026/12/08 17:00",
@@ -357,7 +357,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.065731+00:00",
+          "last_checked": "2026-12-05T23:14:30.534214+00:00",
           "list_text": "活動時間：2026/12/15 17:30 至 2026/12/15 20:00\n報名期間：2026/11/20 11:08 至 2026/12/08 12:00\n名額資訊：人數上限： 20 已報名人數： 20 待審核人數： 0",
           "event_time": "2026/12/15 17:30 至 2026/12/15 20:00",
           "registration_time": "2026/11/20 11:08 至 2026/12/08 12:00",
@@ -388,7 +388,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.065909+00:00",
+          "last_checked": "2026-12-05T23:14:30.534326+00:00",
           "list_text": "活動時間：2026/12/17 08:30 至 2026/12/17 17:00\n報名期間：2026/11/24 10:00 至 2026/12/11 10:00\n名額資訊：人數上限： 25 已報名人數： 25 待審核人數： 0",
           "event_time": "2026/12/17 08:30 至 2026/12/17 17:00",
           "registration_time": "2026/11/24 10:00 至 2026/12/11 10:00",
@@ -419,7 +419,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.066081+00:00",
+          "last_checked": "2026-12-05T23:14:30.534429+00:00",
           "list_text": "活動時間：2026/12/18 12:10 至 2026/12/18 13:00\n報名期間：2026/11/23 00:00 至 2026/12/17 12:00\n名額資訊：人數上限： 80 已報名人數： 0 待審核人數： 20",
           "event_time": "2026/12/18 12:10 至 2026/12/18 13:00",
           "registration_time": "2026/11/23 00:00 至 2026/12/17 12:00",
@@ -447,7 +447,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.066300+00:00",
+          "last_checked": "2026-12-05T23:14:30.534574+00:00",
           "list_text": "活動時間：2026/12/18 15:10 至 2026/12/18 16:30\n報名期間：2026/12/18 15:10 至 2026/12/18 16:30\n名額資訊：人數上限： 100 已報名人數： 0 待審核人數： 0",
           "event_time": "2026/12/18 15:10 至 2026/12/18 16:30",
           "registration_time": "2026/12/18 15:10 至 2026/12/18 16:30",
@@ -478,7 +478,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.066470+00:00",
+          "last_checked": "2026-12-05T23:14:30.534679+00:00",
           "list_text": "活動時間：2026/12/19 09:20 至 2026/12/19 15:30\n報名期間：2026/11/10 16:45 至 2026/12/10 12:00\n名額資訊：人數上限： 30 已報名人數： 30 待審核人數： 0",
           "event_time": "2026/12/19 09:20 至 2026/12/19 15:30",
           "registration_time": "2026/11/10 16:45 至 2026/12/10 12:00",
@@ -509,7 +509,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.066633+00:00",
+          "last_checked": "2026-12-05T23:14:30.534779+00:00",
           "list_text": "活動時間：2026/12/27 08:40 至 2026/12/27 17:00\n報名期間：2026/10/27 00:00 至 2026/12/19 00:00\n名額資訊：人數上限： 100 已報名人數： 90 待審核人數： 1",
           "event_time": "2026/12/27 08:40 至 2026/12/27 17:00",
           "registration_time": "2026/10/27 00:00 至 2026/12/19 00:00",
@@ -540,7 +540,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-05T17:11:45.066794+00:00",
+          "last_checked": "2026-12-05T23:14:30.534878+00:00",
           "list_text": "活動時間：2026/12/29 08:30 至 2026/12/29 17:00\n報名期間：2026/11/24 10:00 至 2026/12/24 10:00\n名額資訊：人數上限： 25 已報名人數： 25 待審核人數： 0",
           "event_time": "2026/12/29 08:30 至 2026/12/29 17:00",
           "registration_time": "2026/11/24 10:00 至 2026/12/24 10:00",
@@ -551,7 +551,7 @@
     {
       "source": "學校最新公告",
       "status": "ok",
-      "checked_at": "2026-12-05T17:11:45.066837+00:00",
+      "checked_at": "2026-12-05T23:14:30.534897+00:00",
       "count": 5,
       "records": [
         {
@@ -589,7 +589,7 @@
           ],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:47.488130+00:00",
+          "last_checked": "2026-12-05T23:14:32.363979+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -636,7 +636,7 @@
           ],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:47.488178+00:00",
+          "last_checked": "2026-12-05T23:14:32.364017+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -676,7 +676,7 @@
           ],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:47.488209+00:00",
+          "last_checked": "2026-12-05T23:14:32.364039+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -693,7 +693,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:47.488239+00:00",
+          "last_checked": "2026-12-05T23:14:32.364061+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -733,7 +733,7 @@
           ],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:47.488296+00:00",
+          "last_checked": "2026-12-05T23:14:32.364099+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -743,7 +743,7 @@
     {
       "source": "生涯發展與實習",
       "status": "ok",
-      "checked_at": "2026-12-05T17:11:51.752317+00:00",
+      "checked_at": "2026-12-05T23:14:35.931448+00:00",
       "count": 5,
       "records": [
         {
@@ -758,7 +758,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:53.138558+00:00",
+          "last_checked": "2026-12-05T23:14:37.074316+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -775,7 +775,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:53.138605+00:00",
+          "last_checked": "2026-12-05T23:14:37.074352+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -792,7 +792,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:53.138638+00:00",
+          "last_checked": "2026-12-05T23:14:37.074373+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -809,7 +809,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:53.138671+00:00",
+          "last_checked": "2026-12-05T23:14:37.074397+00:00",
           "linked_pages": [
             {
               "title": "租屋資訊(學安室)",
@@ -833,7 +833,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:53.138705+00:00",
+          "last_checked": "2026-12-05T23:14:37.074420+00:00",
           "linked_pages": [
             {
               "title": "租屋資訊(學安室)",
@@ -850,15 +850,15 @@
     {
       "source": "國際交流與交換",
       "status": "ok",
-      "checked_at": "2026-12-05T17:11:55.370067+00:00",
+      "checked_at": "2026-12-05T23:14:38.705135+00:00",
       "count": 2,
       "records": [
         {
           "source": "國際交流與交換",
           "title": "【本處】從心開始工作坊(英語場)",
           "url": "https://oia.nchu.edu.tw/index.php/zh/1-2-news-tw/1-2-2-for-intl-tw/4124-【oia-x-健諮中心】-心理健康系列英文講座",
-          "full_text": "詳細內容 點擊數: 4913 【OIA x 健諮中心】 🌟從心開始工作坊(英語場)🌟 歡迎參加國際處與健諮中心合作之心理健康工作坊，幫助您理解文化衝擊、認識情緒及壓力管理，並在台灣結交知心好友！ 📢 所有工作坊皆以英語進行 參與者可獲得114學年度第5學期我的 中興時代「國際關」 集點點數1點 📅 Date & Time 🎭 Activity 📍 Location 🎤 Leader 2026/10/07（三）12:00 - 14:00 🔍 文化適應與人際互動 Cultural Adaptation and Interpersonal Interaction 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/11/11（三）12:00 - 14:00 🧑‍🤝‍🧑 情緒管理及壓力調適 Emotional and stress management 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/12/9（三）10:00 - 13:00 🌲 壓力調適-聖誕花圈手作課程-Stress management-Christmas Wreath Making 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/12/16（三）09:00 - 17:00 團體建立活動-跳格子 Team-Building Activity – Hopscotch 鬪科技 詹凱硯 兼任諮商心理師 Top 隱私聲明 | 資訊安全 | 網站導覽 | 智財宣導 | 聯絡我們 |\\n網站個人隱私權及資訊安全宣告 歡迎來到國立中興大學國際事務處網站！ 為了讓您能夠更安心的使用本網站所提供的各項服務，在此特別向您說明本網站的資訊安全及個人隱私權政策如下： 一、個人資料之收集及運用 當您參與訂閱電子報或其他相關服務時，您所提供之資料，本網站不會將其應用在超出收集特定目的以外的用途，亦不會對第三者揭露。 二、資料安全及保護 本網站裝設防火牆及入侵偵測系統防止非法入侵、破壞或竊取資料，避免相關資料遭到非法存取使用。此外，所有下載服務皆為本網站所製作檢測的，您可放心存取使用。 三、自我保護措施 最後提醒您切勿將個人資料提供給任何人。且在登入各管理網頁後，務必記得登出，以保障您的權益。",
-          "summary": "詳細內容 點擊數: 4913 【OIA x 健諮中心】 🌟從心開始工作坊(英語場)🌟 歡迎參加國際處與健諮中心合作之心理健康工作坊，幫助您理解文化衝擊、認識情緒及壓力管理，並在台灣結交知心好友！ 📢 所有工作坊皆以英語進行 參與者可獲得114學年度第5學期我的 中興時代「國際關」 集點點數1點 📅 Date & Time 🎭 Activity 📍 Location 🎤 Leader 2026/10/07（三）12:00 - 14:00 🔍 文化適應與人際互動 Cultural Adaptation and Interpersonal Interaction 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/11/11（三）12:00 - 14:00 🧑‍🤝‍🧑 情緒管理及壓力調適 Emotional and stress management 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/12/9（三）10:00 - 13:00 🌲 壓力調適-聖誕花圈手作課程-Stress management-Christmas Wreath Making 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/12/16（三）09:00 - 17:00 團體建立活動-跳格子 Team-Building Activity – Hopscotch 鬪科技 詹凱硯 兼任諮商心理師 Top 隱私聲明 | 資訊安全 | 網站導覽 | 智財宣導 | 聯絡我們 |\\n網站個人隱私權及資訊安全宣告 歡迎來到國立中興大學國際事務處網站！ 為了讓您能夠更安心的使用本網站所提供的各項服務，在此特別向您說明本網站的資訊安全及個人隱私權政策如下： 一、個人資料之收集及運用 當您參與訂閱電子報或其他相關服務時，您所提供之資料，本網站不會將其應用在超出收集特定目的以外的用途，亦不會對第三者揭露。 二、資料安全及保護 本網站裝設防火牆及入侵偵測系統防止非法入侵、破壞或竊取資料，避免相關資料遭到非法存取使用。 此外，所有下載服務皆為本網站所製作檢測的，您可放心存取使用。",
+          "full_text": "詳細內容 點擊數: 4915 【OIA x 健諮中心】 🌟從心開始工作坊(英語場)🌟 歡迎參加國際處與健諮中心合作之心理健康工作坊，幫助您理解文化衝擊、認識情緒及壓力管理，並在台灣結交知心好友！ 📢 所有工作坊皆以英語進行 參與者可獲得114學年度第5學期我的 中興時代「國際關」 集點點數1點 📅 Date & Time 🎭 Activity 📍 Location 🎤 Leader 2026/10/07（三）12:00 - 14:00 🔍 文化適應與人際互動 Cultural Adaptation and Interpersonal Interaction 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/11/11（三）12:00 - 14:00 🧑‍🤝‍🧑 情緒管理及壓力調適 Emotional and stress management 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/12/9（三）10:00 - 13:00 🌲 壓力調適-聖誕花圈手作課程-Stress management-Christmas Wreath Making 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/12/16（三）09:00 - 17:00 團體建立活動-跳格子 Team-Building Activity – Hopscotch 鬪科技 詹凱硯 兼任諮商心理師 Top 隱私聲明 | 資訊安全 | 網站導覽 | 智財宣導 | 聯絡我們 |\\n網站個人隱私權及資訊安全宣告 歡迎來到國立中興大學國際事務處網站！ 為了讓您能夠更安心的使用本網站所提供的各項服務，在此特別向您說明本網站的資訊安全及個人隱私權政策如下： 一、個人資料之收集及運用 當您參與訂閱電子報或其他相關服務時，您所提供之資料，本網站不會將其應用在超出收集特定目的以外的用途，亦不會對第三者揭露。 二、資料安全及保護 本網站裝設防火牆及入侵偵測系統防止非法入侵、破壞或竊取資料，避免相關資料遭到非法存取使用。此外，所有下載服務皆為本網站所製作檢測的，您可放心存取使用。 三、自我保護措施 最後提醒您切勿將個人資料提供給任何人。且在登入各管理網頁後，務必記得登出，以保障您的權益。",
+          "summary": "詳細內容 點擊數: 4915 【OIA x 健諮中心】 🌟從心開始工作坊(英語場)🌟 歡迎參加國際處與健諮中心合作之心理健康工作坊，幫助您理解文化衝擊、認識情緒及壓力管理，並在台灣結交知心好友！ 📢 所有工作坊皆以英語進行 參與者可獲得114學年度第5學期我的 中興時代「國際關」 集點點數1點 📅 Date & Time 🎭 Activity 📍 Location 🎤 Leader 2026/10/07（三）12:00 - 14:00 🔍 文化適應與人際互動 Cultural Adaptation and Interpersonal Interaction 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/11/11（三）12:00 - 14:00 🧑‍🤝‍🧑 情緒管理及壓力調適 Emotional and stress management 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/12/9（三）10:00 - 13:00 🌲 壓力調適-聖誕花圈手作課程-Stress management-Christmas Wreath Making 綜合教學大樓4樓 Y411 Complex Teaching Building 詹凱硯 兼任諮商心理師 2026/12/16（三）09:00 - 17:00 團體建立活動-跳格子 Team-Building Activity – Hopscotch 鬪科技 詹凱硯 兼任諮商心理師 Top 隱私聲明 | 資訊安全 | 網站導覽 | 智財宣導 | 聯絡我們 |\\n網站個人隱私權及資訊安全宣告 歡迎來到國立中興大學國際事務處網站！ 為了讓您能夠更安心的使用本網站所提供的各項服務，在此特別向您說明本網站的資訊安全及個人隱私權政策如下： 一、個人資料之收集及運用 當您參與訂閱電子報或其他相關服務時，您所提供之資料，本網站不會將其應用在超出收集特定目的以外的用途，亦不會對第三者揭露。 二、資料安全及保護 本網站裝設防火牆及入侵偵測系統防止非法入侵、破壞或竊取資料，避免相關資料遭到非法存取使用。 此外，所有下載服務皆為本網站所製作檢測的，您可放心存取使用。",
           "summary_type": "規則式重點摘錄（保留完整原文供核對）",
           "dates_found": [
             " 2026-12-02",
@@ -891,7 +891,7 @@
           ],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:57.357827+00:00",
+          "last_checked": "2026-12-05T23:14:40.007607+00:00",
           "list_text": "重要訊息 公告-國際學生 【本處】從心開始工作坊(英語場) 2026-12-02 公告-本地學生 【本處】115學年第一學期永續發展目標全英語系列講座 2026-12-02 【本處】我的中興時代🌍國際\"關\" ▶來活動 集5點 換好禮! (115-1) 2026-12-02 【本處】日本留學獎學金説明會 2026-11-30 【本處】大陸學生學伴招募 2026-11-30",
           "linked_pages": [
             {
@@ -938,7 +938,7 @@
           ],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:11:57.358875+00:00",
+          "last_checked": "2026-12-05T23:14:40.008345+00:00",
           "list_text": "最新消息 其他 【本處】泱 Ripple | 2027 興大國際星空電影節 🎥 2026-11-26 【本處】本校國際志工社榮獲115年青年海外和平志工績優團隊優等 2026-11-25 國際學生 【本處】Career Compass｜生涯探索工作坊 2026-11-26 【本處】Global Alumni Connect 國際職涯交流活動 2026-11-19 【本處】【線上企業說明會】日月光投控旗下 USI 環旭電子 2026-11-18 轉知 【轉知】國立臺灣師範大學教育學系與加利福尼亞大學洛杉磯分校(UCLA)合作辦理2027年研究生暑期赴外進修課程 2026-12-01 【轉知】青年百億海外圓夢基金計畫：東京流音逐夢啟航計畫 2026-11-27 【轉知】臺中市政府地方稅務局「使用牌照稅」中文版宣導文宣 2026-11-24",
           "linked_pages": [
             {
@@ -956,7 +956,7 @@
     {
       "source": "宿舍公告",
       "status": "ok",
-      "checked_at": "2026-12-05T17:11:59.745886+00:00",
+      "checked_at": "2026-12-05T23:14:41.709950+00:00",
       "count": 5,
       "records": [
         {
@@ -971,7 +971,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:00.517970+00:00",
+          "last_checked": "2026-12-05T23:14:42.300894+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -988,7 +988,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:00.518019+00:00",
+          "last_checked": "2026-12-05T23:14:42.300930+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -997,8 +997,8 @@
           "source": "宿舍公告",
           "title": "ENGLISH",
           "url": "https://www.osa.nchu.edu.tw/osa/en/dorm",
-          "full_text": "Office of Student Affairs Student Housing Service Division Home Application for bed space for freshmen and Check-in precautions、Parking discount method News Loading... TOP\\n115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5297",
-          "summary": "Office of Student Affairs Student Housing Service Division Home Application for bed space for freshmen and Check-in precautions、Parking discount method News Loading... TOP\\n115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5297",
+          "full_text": "Office of Student Affairs Student Housing Service Division Home Application for bed space for freshmen and Check-in precautions、Parking discount method News Loading... TOP\\n115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5298",
+          "summary": "Office of Student Affairs Student Housing Service Division Home Application for bed space for freshmen and Check-in precautions、Parking discount method News Loading... TOP\\n115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5298",
           "summary_type": "規則式重點摘錄（保留完整原文供核對）",
           "dates_found": [
             " 2026-07-30",
@@ -1008,12 +1008,12 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:00.518053+00:00",
+          "last_checked": "2026-12-05T23:14:42.300952+00:00",
           "linked_pages": [
             {
               "title": "Application for bed space for freshmen and Check-in precautions、Parking discount method",
               "url": "https://www.osa.nchu.edu.tw/osa/dorm/sys/modules/tadnews/index.php?nsn=2029",
-              "full_text": "115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5297",
+              "full_text": "115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5298",
               "dates_found": [
                 " 2026-07-30",
                 "2026-07-30"
@@ -1035,7 +1035,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:00.518088+00:00",
+          "last_checked": "2026-12-05T23:14:42.300977+00:00",
           "linked_pages": [
             {
               "title": "租屋資訊(學安室)",
@@ -1059,7 +1059,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:00.518123+00:00",
+          "last_checked": "2026-12-05T23:14:42.301000+00:00",
           "linked_pages": [
             {
               "title": "租屋資訊(學安室)",
@@ -1076,7 +1076,7 @@
     {
       "source": "電機系公告",
       "status": "ok",
-      "checked_at": "2026-12-05T17:12:02.813212+00:00",
+      "checked_at": "2026-12-05T23:14:43.973168+00:00",
       "count": 5,
       "records": [
         {
@@ -1091,7 +1091,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:04.091462+00:00",
+          "last_checked": "2026-12-05T23:14:44.981963+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -1123,7 +1123,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:04.091516+00:00",
+          "last_checked": "2026-12-05T23:14:44.982006+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -1153,7 +1153,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:04.091557+00:00",
+          "last_checked": "2026-12-05T23:14:44.982033+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -1185,7 +1185,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:04.091605+00:00",
+          "last_checked": "2026-12-05T23:14:44.982067+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -1217,7 +1217,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:04.091649+00:00",
+          "last_checked": "2026-12-05T23:14:44.982096+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -1240,7 +1240,7 @@
     {
       "source": "教務處選課與學籍",
       "status": "ok",
-      "checked_at": "2026-12-05T17:12:09.892499+00:00",
+      "checked_at": "2026-12-05T23:14:49.607112+00:00",
       "count": 10,
       "records": [
         {
@@ -1257,7 +1257,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.600332+00:00",
+          "last_checked": "2026-12-05T23:14:51.809108+00:00",
           "list_text": "2026-09-10 敬請各教學單位檢視課程規畫表所列必修0學分課程，並依教育部來函配合修正。",
           "linked_pages": [],
           "attachment_texts": [],
@@ -1277,7 +1277,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.600561+00:00",
+          "last_checked": "2026-12-05T23:14:51.809263+00:00",
           "list_text": "2026-09-09 【臺灣國立大學系統】115-1學期跨校學分學程申請公告",
           "linked_pages": [],
           "attachment_texts": [],
@@ -1297,7 +1297,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.600776+00:00",
+          "last_checked": "2026-12-05T23:14:51.809427+00:00",
           "list_text": "2026-09-07 【調教室通知】因應綜合教學大樓1樓走廊裝修調教室通知~10/11",
           "linked_pages": [],
           "attachment_texts": [],
@@ -1319,7 +1319,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.601005+00:00",
+          "last_checked": "2026-12-05T23:14:51.809555+00:00",
           "list_text": "2026-09-04 【 施工通知】 9月3日至11月27日綜合教學大樓1樓走廊裝修通知",
           "linked_pages": [],
           "attachment_texts": [],
@@ -1343,7 +1343,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.601210+00:00",
+          "last_checked": "2026-12-05T23:14:51.809675+00:00",
           "list_text": "2026-05-04 【臺灣國立大學系統】115學年度跨校輔系、雙主修申請公告",
           "linked_pages": [],
           "attachment_texts": [],
@@ -1364,7 +1364,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.601418+00:00",
+          "last_checked": "2026-12-05T23:14:51.809795+00:00",
           "list_text": "2025-06-09 （115.5.6更新完成）公告新版教學大綱－因應114學年度正式實施【學期16週】"
         },
         {
@@ -1381,7 +1381,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.601633+00:00",
+          "last_checked": "2026-12-05T23:14:51.809913+00:00",
           "list_text": "2024-04-25 【公告】轉知教育部來函說明專科以上課程安排規範，請查照並配合辦理。"
         },
         {
@@ -1398,7 +1398,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.601844+00:00",
+          "last_checked": "2026-12-05T23:14:51.810032+00:00",
           "list_text": "2023-09-21 【公告】本校與國內多所學校簽訂跨校選課合作協議書"
         },
         {
@@ -1415,7 +1415,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.602053+00:00",
+          "last_checked": "2026-12-05T23:14:51.810151+00:00",
           "list_text": "2026-10-07 【臺灣國立大學系統】首屆跨校合作開設學分學程徵件 即日起受理申請"
         },
         {
@@ -1432,7 +1432,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-05T17:12:12.602247+00:00",
+          "last_checked": "2026-12-05T23:14:51.810266+00:00",
           "list_text": "2026-10-07 【臺灣國立大學系統】跨校學分學程申請公告"
         }
       ]
