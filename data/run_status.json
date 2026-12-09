@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-08T16:42:15.276738+00:00",
+  "run_at": "2026-12-09T02:37:30.456378+00:00",
   "events": [
     {
       "source": "圖書館活動",
@@ -60,7 +60,7 @@
     {
       "source": "獎學金",
       "status": "ok",
-      "count": 107,
+      "count": 108,
       "error": null,
       "warnings": [],
       "detail_pages_fetched": null,
