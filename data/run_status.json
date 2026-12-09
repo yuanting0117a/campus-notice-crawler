@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-09T02:37:30.456378+00:00",
+  "run_at": "2026-12-09T16:38:58.507650+00:00",
   "events": [
     {
       "source": "圖書館活動",
@@ -60,7 +60,7 @@
     {
       "source": "獎學金",
       "status": "ok",
-      "count": 108,
+      "count": 110,
       "error": null,
       "warnings": [],
       "detail_pages_fetched": null,
@@ -71,15 +71,15 @@
     {
       "source": "嘉義大學獎助學金",
       "status": "partial",
-      "count": 18,
+      "count": 19,
       "error": null,
       "warnings": [
         "校外獎助學金第 2 頁分頁回傳系統錯誤，僅保留已成功取得的公告"
       ],
-      "detail_pages_fetched": 18,
+      "detail_pages_fetched": 19,
       "internal_categories_crawled": 11,
       "department_boards_crawled": 6,
-      "attachment_count": 24
+      "attachment_count": 27
     },
     {
       "source": "高師大獎助學金",
