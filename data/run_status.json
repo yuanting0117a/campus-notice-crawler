@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-13T00:06:22.476677+00:00",
+  "run_at": "2026-12-13T06:23:35.437990+00:00",
   "events": [
     {
       "source": "圖書館活動",
-      "status": "empty",
+      "status": "error",
       "count": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='cal.lib.nchu.edu.tw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cal.lib.nchu.edu.tw', port=443) at 0x7df45354de80>, 'Connection to cal.lib.nchu.edu.tw timed out. (connect timeout=12)'))"
     },
     {
       "source": "自主學習活動",
@@ -22,13 +22,13 @@
     {
       "source": "學校最新公告",
       "status": "ok",
-      "count": 5,
+      "count": 50,
       "error": null
     },
     {
       "source": "生涯發展與實習",
       "status": "ok",
-      "count": 5,
+      "count": 50,
       "error": null
     },
     {
@@ -40,13 +40,13 @@
     {
       "source": "宿舍公告",
       "status": "ok",
-      "count": 5,
+      "count": 50,
       "error": null
     },
     {
       "source": "電機系公告",
       "status": "ok",
-      "count": 5,
+      "count": 21,
       "error": null
     },
     {
@@ -71,15 +71,15 @@
     {
       "source": "嘉義大學獎助學金",
       "status": "partial",
-      "count": 20,
+      "count": 21,
       "error": null,
       "warnings": [
         "校外獎助學金第 2 頁分頁回傳系統錯誤，僅保留已成功取得的公告"
       ],
-      "detail_pages_fetched": 20,
+      "detail_pages_fetched": 21,
       "internal_categories_crawled": 11,
       "department_boards_crawled": 6,
-      "attachment_count": 23
+      "attachment_count": 26
     },
     {
       "source": "高師大獎助學金",
@@ -95,8 +95,10 @@
   ],
   "transit": {
     "status": "image_only",
+    "timetable_status": "image_only",
     "routes": 0,
     "notice_count": 1,
     "error": null
-  }
+  },
+  "errors": []
 }
