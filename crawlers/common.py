@@ -1,7 +1,8 @@
 from __future__ import annotations
-import re, time, json
+import re, time, json, random
 from io import BytesIO
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
+from email.utils import parsedate_to_datetime
 from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
@@ -10,13 +11,120 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; NCHUCampusNoticeCrawler/1.0; 
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 TIMEOUT = 12
+# Politeness / robustness limits.  Detail pages, related pages and PDFs are
+# fetched back-to-back, so keep a small gap between requests and retry only
+# transient failures (429 / 5xx / connection errors) with backoff.
+MAX_ATTEMPTS = 3
+RETRY_BACKOFF_BASE = 1.0  # seconds; doubled per attempt, plus jitter
+RETRY_AFTER_MAX = 30.0  # cap for server-provided Retry-After
+REQUEST_DELAY = 0.25  # minimum seconds between requests
+MAX_RESPONSE_BYTES = 8 * 1024 * 1024  # HTML pages
+MAX_PDF_BYTES = 15 * 1024 * 1024
+MAX_PDF_PAGES = 30
+MAX_PDF_TEXT_CHARS = 60000
 
-def fetch(url):
-    r = SESSION.get(url, timeout=TIMEOUT)
-    r.raise_for_status()
-    content_type = (r.headers.get("Content-Type") or "").lower()
+_last_request_at = 0.0
+
+
+def _throttle():
+    """Enforce a minimum interval between outgoing requests."""
+    global _last_request_at
+    now = time.monotonic()
+    wait = REQUEST_DELAY - (now - _last_request_at)
+    if wait > 0:
+        time.sleep(wait)
+        now = time.monotonic()
+    _last_request_at = now
+
+
+def parse_retry_after(value, now=None):
+    """Parse a Retry-After header (seconds or HTTP date), capped.
+
+    Returns seconds to wait, or None when the header is absent/unparseable.
+    """
+    if not value:
+        return None
+    value = str(value).strip()
+    if value.isdigit():
+        return min(float(value), RETRY_AFTER_MAX)
+    try:
+        retry_at = parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return None
+    if retry_at is None:
+        return None
+    if retry_at.tzinfo is None:
+        retry_at = retry_at.replace(tzinfo=timezone.utc)
+    current = now or datetime.now(timezone.utc)
+    return max(0.0, min((retry_at - current).total_seconds(), RETRY_AFTER_MAX))
+
+
+def _retry_delay(attempt, response=None):
+    if response is not None:
+        retry_after = parse_retry_after(response.headers.get("Retry-After"))
+        if retry_after is not None:
+            return retry_after
+    return RETRY_BACKOFF_BASE * (2 ** attempt) + random.uniform(0, 0.5)
+
+
+def _read_capped(response, max_bytes):
+    declared = response.headers.get("Content-Length")
+    if declared and declared.isdigit() and int(declared) > max_bytes:
+        raise ValueError(f"Response too large ({declared} bytes, limit {max_bytes})")
+    chunks, total = [], 0
+    for chunk in response.iter_content(chunk_size=65536):
+        if not chunk:
+            continue
+        total += len(chunk)
+        if total > max_bytes:
+            raise ValueError(f"Response too large (>{max_bytes} bytes)")
+        chunks.append(chunk)
+    return b"".join(chunks)
+
+
+def _request_bytes(url, max_bytes=MAX_RESPONSE_BYTES, params=None, timeout=TIMEOUT):
+    """GET with retries on 429/5xx/connection errors and a size cap.
+
+    Returns (content_bytes, final_url, content_type, encoding).
+    Non-transient HTTP
+    errors (other 4xx) and oversized responses raise immediately.
+    """
+    last_error = None
+    for attempt in range(MAX_ATTEMPTS):
+        _throttle()
+        response = None
+        try:
+            response = SESSION.get(url, params=params, timeout=timeout, stream=True)
+            if response.status_code == 429 or response.status_code >= 500:
+                if attempt < MAX_ATTEMPTS - 1:
+                    delay = _retry_delay(attempt, response)
+                    response.close()
+                    time.sleep(delay)
+                    continue
+            response.raise_for_status()
+            content = _read_capped(response, max_bytes)
+            content_type = (response.headers.get("Content-Type") or "").lower()
+            encoding = response.encoding
+            if not encoding or encoding.lower() == "iso-8859-1":
+                # Let requests sniff the charset from the bytes already read.
+                response._content = content
+                encoding = response.apparent_encoding or encoding or "utf-8"
+            return content, response.url, content_type, encoding
+        except (requests.ConnectionError, requests.Timeout) as exc:
+            last_error = exc
+            if attempt >= MAX_ATTEMPTS - 1:
+                raise
+            time.sleep(_retry_delay(attempt))
+        finally:
+            if response is not None:
+                response.close()
+    raise last_error  # pragma: no cover - loop always returns or raises
+
+
+def fetch(url, params=None):
+    content, final_url, content_type, encoding = _request_bytes(url, params=params)
     # Never decode binary documents (PDF, legacy Office, DOCX/XLSX ZIP containers) as HTML.
-    signature = r.content[:8]
+    signature = content[:8]
     if ("application/pdf" in content_type or
         "application/msword" in content_type or
         "application/vnd" in content_type or
@@ -24,8 +132,7 @@ def fetch(url):
         signature.startswith(b"PK\x03\x04") or
         signature.startswith(bytes.fromhex("D0CF11E0A1B11AE1"))):
         raise ValueError("Binary attachment is not an HTML page")
-    r.encoding = r.apparent_encoding or r.encoding
-    return r.text, r.url
+    return content.decode(encoding, errors="replace"), final_url
 
 def clean(text):
     return re.sub(r"\s+", " ", text or "").strip()
@@ -105,29 +212,70 @@ def extractive_summary(text, limit=5):
 
 def extract_pdf_text(url):
     try:
-        response = SESSION.get(url, timeout=TIMEOUT)
-        response.raise_for_status()
-        content_type = (response.headers.get("Content-Type") or "").lower()
-        is_pdf = ("application/pdf" in content_type or response.content[:5] == b"%PDF-"
+        content, _final_url, content_type, _encoding = _request_bytes(
+            url, max_bytes=MAX_PDF_BYTES
+        )
+        is_pdf = ("application/pdf" in content_type or content[:5] == b"%PDF-"
                   or re.search(r"\.pdf($|[?#])", url, re.I))
         if not is_pdf:
             return ""
         from pypdf import PdfReader
-        reader = PdfReader(BytesIO(response.content))
-        return clean(" ".join(page.extract_text() or "" for page in reader.pages))
+        reader = PdfReader(BytesIO(content))
+        text = clean(" ".join(
+            page.extract_text() or "" for page in reader.pages[:MAX_PDF_PAGES]
+        ))
+        return text[:MAX_PDF_TEXT_CHARS]
     except Exception:
         return ""
 
+_DATE_RE = re.compile(
+    r"(?<!\d)(?:民國\s*)?(1\d{2}|20\d{2})\s*[年./-]\s*(\d{1,2})\s*[月./-]\s*(\d{1,2})\s*日?(?!\d)"
+)
+
+
 def extract_dates(text):
-    patterns = [
-        r"(?:民國)?\s*(?:1\d{2}|20\d{2})[年./-]\s*\d{1,2}[月./-]\s*\d{1,2}日?",
-        r"20\d{2}/\d{1,2}/\d{1,2}",
-        r"20\d{2}-\d{1,2}-\d{1,2}",
-    ]
-    found = []
-    for p in patterns:
-        found.extend(re.findall(p, text or ""))
-    return list(dict.fromkeys(found))
+    """Extract dates as ISO ``YYYY-MM-DD`` strings.
+
+    Accepts Gregorian (2026/12/15, 2026年12月15日) and ROC (民國115年12月15日,
+    115/12/15) forms, validates that each date really exists, de-duplicates
+    equivalent forms, and keeps the order in which dates appear in the text.
+    """
+    found, seen = [], set()
+    for match in _DATE_RE.finditer(text or ""):
+        year, month, day = (int(part) for part in match.groups())
+        if year < 1911:  # ROC year
+            year += 1911
+        try:
+            iso = date(year, month, day).isoformat()
+        except ValueError:
+            continue
+        if iso not in seen:
+            seen.add(iso)
+            found.append(iso)
+    return found
+
+
+def dedupe_records(records):
+    """Drop duplicate records, keeping the first occurrence.
+
+    The key is (source, normalised title, deadline_date); when a record has
+    no deadline the URL is used instead.  Collective announcements split
+    into several awards share one URL but have different titles, so they
+    are all kept, while the same announcement cross-posted on two boards
+    (same title and deadline, different URL) collapses to one.
+    """
+    seen, unique = set(), []
+    for record in records or []:
+        key = (
+            record.get("source") or "",
+            clean(record.get("title", "")).lower(),
+            record.get("deadline_date") or record.get("url") or "",
+        )
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(record)
+    return unique
 
 def classify_audience(text):
     keys = ["本校學生", "全校學生", "大學部", "研究生", "碩士班", "博士班", "教職員", "不限", "限本校"]
@@ -210,12 +358,21 @@ def make_record(source, title, url, text, extra=None):
     rec.update({k:v for k,v in extra.items() if k != "links"})
     return rec
 
-def crawl_listing(source, url, max_details=50, title_selector=None):
-    html, final_url = fetch(url)
+def crawl_listing(source, url, max_details=50, title_selector=None, max_records=50, prefetched=None):
+    # max_records bounds how many listing records are kept (both the
+    # row-based and fallback paths); max_details bounds how many of them
+    # get their detail page fetched.  prefetched=(html, final_url) lets a
+    # caller that already fetched the listing page avoid fetching it twice.
+    if prefetched is not None:
+        html, final_url = prefetched
+    else:
+        html, final_url = fetch(url)
     soup = BeautifulSoup(html, "lxml")
     records, seen = [], set()
     # Capture rows/cards first, retaining the whole row's original text.
     for node in soup.select("tr, article, .item, .event, .activity, .news, .card, .list-group-item, .event-item, .activity-item"):
+        if len(records) >= max_records:
+            break
         text = clean(node.get_text(" ", strip=True))
         anchors = node.select("a[href]")
         if not anchors or len(text) < 12:
@@ -265,7 +422,7 @@ def crawl_listing(source, url, max_details=50, title_selector=None):
                 continue
             seen.add(href)
             records.append(make_record(source, link["title"], href, link["title"], {"links": []}))
-            if len(records) >= max_details:
+            if len(records) >= max_records:
                 break
     # Enrich records with their detail pages and a bounded number of linked information pages.
     for rec in records[:max_details]:
@@ -275,8 +432,8 @@ def crawl_listing(source, url, max_details=50, title_selector=None):
         if detail["fetch_status"] == "ok":
             related_pages, related_attachments = crawl_related_pages(detail["links"], detail["url"])
             rec["linked_pages"] = related_pages
-            linked_text = "\\n".join(p["full_text"] for p in related_pages if p["full_text"])
-            rec["full_text"] = "\\n".join(x for x in [detail["full_text"], linked_text] if x) or rec["full_text"]
+            linked_text = "\n".join(p["full_text"] for p in related_pages if p["full_text"])
+            rec["full_text"] = "\n".join(x for x in [detail["full_text"], linked_text] if x) or rec["full_text"]
             rec["summary"] = extractive_summary(rec["full_text"])
             rec["dates_found"] = list(dict.fromkeys(rec["dates_found"] + detail["dates_found"] +
                 [d for p in related_pages for d in p["dates_found"]]))
@@ -284,7 +441,7 @@ def crawl_listing(source, url, max_details=50, title_selector=None):
                 [l for l in detail["links"] if is_registration_link(l)]}.values())
             rec["attachments"] = list({x["url"]: x for x in rec["attachments"] +
                 [l for l in detail["links"] + related_attachments
-                 if re.search(r"\\.(pdf|docx?|xlsx?|pptx?)(?:$|[?#])", l["url"], re.I)]}.values())
+                 if re.search(r"\.(pdf|docx?|xlsx?|pptx?)(?:$|[?#])", l["url"], re.I)]}.values())
             rec["attachment_texts"] = []
             for attachment in rec["attachments"][:5]:
                 if attachment["url"].lower().split("?")[0].endswith(".pdf"):

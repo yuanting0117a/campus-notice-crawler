@@ -1,8 +1,11 @@
-from .common import safe_source, fetch, make_record, clean, extract_dates, extract_detail, crawl_related_pages, is_registration_link, extractive_summary
+from .common import safe_source, fetch, make_record, clean, extract_dates, extract_detail, crawl_related_pages, is_registration_link, extractive_summary, dedupe_records
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 import re
-from datetime import datetime
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
+
+TAIPEI = ZoneInfo("Asia/Taipei")
 
 LIST_URL = "https://www.osa.nchu.edu.tw/osa/laa/sys/modules/osa_scholarship/index.html"
 MAIN_URL = "https://www.osa.nchu.edu.tw/osa/laa/scholarship.html"
@@ -170,26 +173,75 @@ def extract_dimensions(audience, criteria):
             departments = ["未註明"]
     return grades, list(dict.fromkeys(departments))
 
-def deadline_fields(raw_deadline, full_text=""):
-    raw = clean(raw_deadline)
-    search_text = raw or clean(full_text)
-    date_value = ""
-    # Accept Gregorian dates and ROC dates (民國年 or bare 3-digit year).
-    match = re.search(r"(?:(?:民國)?(1\d{2}|20\d{2})[年./-]\s*)?(\d{1,2})[月./-]\s*(\d{1,2})日?", search_text)
-    if match:
-        year_text = match.group(1)
-        month, day = int(match.group(2)), int(match.group(3))
-        year = int(year_text) if year_text else datetime.now().year
-        if year < 1911:
+_DEADLINE_DATE_RE = re.compile(
+    r"(?<!\d)(?:(?:民國)?\s*(1\d{2}|20\d{2})\s*[年./-]\s*)?(\d{1,2})\s*[月./-]\s*(\d{1,2})\s*日?(?!\d)"
+)
+# When the deadline must be inferred from the full text, prefer a date that
+# is actually attached to deadline wording over the first date in the text
+# (which is often the application start date).
+_DEADLINE_CONTEXT_RE = re.compile(
+    r"(?:截止日期|截止日|申請截止|收件截止|受理至|申請至|收件至|截止至|截至|至|到)\s*[：:]?\s*"
+    r"((?:(?:民國)?\s*(?:1\d{2}|20\d{2})\s*[年./-]\s*)?\d{1,2}\s*[月./-]\s*\d{1,2}\s*日?)"
+    r"|((?:(?:民國)?\s*(?:1\d{2}|20\d{2})\s*[年./-]\s*)?\d{1,2}\s*[月./-]\s*\d{1,2}\s*日?)\s*(?:前|截止|止)"
+)
+
+
+def _resolve_deadline_date(year_text, month, day, today):
+    """Validate a parsed date and resolve a missing year.
+
+    Returns a ``date`` or None for impossible dates such as Feb 31.  A
+    yearless date that is already more than half a year in the past is
+    treated as next year's (e.g. a January deadline read in December),
+    while a recently-passed date stays in the current year so expired
+    announcements still read as expired.
+    """
+    if year_text:
+        year = int(year_text)
+        if year < 1911:  # ROC year
             year += 1911
-        if 1 <= month <= 12 and 1 <= day <= 31:
-            date_value = f"{year:04d}-{month:02d}-{day:02d}"
-    if not date_value:
-        match = re.search(r"(20\d{2})[-/.](\d{1,2})[-/.](\d{1,2})", search_text)
-        if match:
-            year, month, day = map(int, match.groups())
-            if 1 <= month <= 12 and 1 <= day <= 31:
-                date_value = f"{year:04d}-{month:02d}-{day:02d}"
+        try:
+            return date(year, month, day)
+        except ValueError:
+            return None
+    for year in (today.year, today.year + 1):
+        try:
+            candidate = date(year, month, day)
+        except ValueError:
+            continue  # e.g. Feb 29 in a non-leap year: try next year
+        if year == today.year and (today - candidate).days > 183:
+            continue
+        return candidate
+    return None
+
+
+def _find_deadline_date(text, today):
+    for match in _DEADLINE_DATE_RE.finditer(text or ""):
+        resolved = _resolve_deadline_date(match.group(1), int(match.group(2)), int(match.group(3)), today)
+        if resolved is not None:
+            return resolved
+    return None
+
+
+def deadline_fields(raw_deadline, full_text="", today=None):
+    """Return (deadline_date ISO, deadline_time HH:MM, raw deadline text)."""
+    raw = clean(raw_deadline)
+    if today is None:
+        today = datetime.now(TAIPEI).date()
+    elif isinstance(today, datetime):
+        today = today.date()
+
+    resolved = _find_deadline_date(raw, today) if raw else None
+    if resolved is None and full_text:
+        text = clean(full_text)
+        for match in _DEADLINE_CONTEXT_RE.finditer(text):
+            fragment = match.group(1) or match.group(2) or ""
+            resolved = _find_deadline_date(fragment, today)
+            if resolved is not None:
+                break
+        if resolved is None:
+            resolved = _find_deadline_date(text, today)
+    date_value = resolved.isoformat() if resolved else ""
+
     time_value = ""
     time_match = re.search(r"(\d{1,2})[:：](\d{2})|(?<!\d)(\d{1,2})時(?:(\d{1,2})分?)?", raw)
     if time_match:
@@ -210,7 +262,7 @@ def split_collective_award_notice(detail_url, parent_title, parent_deadline=""):
         if text and any(k in text for k in ["收件時間", "以申請一項為限", "新生(轉學生)", "獎助學金管理委員會"]):
             if len(text) < 1200 and text not in shared_parts:
                 shared_parts.append(text)
-    shared_text = "\\n".join(shared_parts)
+    shared_text = "\n".join(shared_parts)
     records = []
     for table in soup.find_all("table"):
         rows = table.find_all("tr")
@@ -229,7 +281,7 @@ def split_collective_award_notice(detail_url, parent_title, parent_deadline=""):
             criteria = clean(criteria)
             if not award_title or not criteria:
                 continue
-            full_text = "\\n".join(x for x in [
+            full_text = "\n".join(x for x in [
                 "所屬綜合公告：" + parent_title,
                 shared_text,
                 "獎學金名稱：" + award_title,
@@ -240,6 +292,7 @@ def split_collective_award_notice(detail_url, parent_title, parent_deadline=""):
             ] if x)
             grades, departments = extract_dimensions("", criteria)
             categories = classify(award_title, "", criteria)
+            parent_deadline_fields = deadline_fields(parent_deadline, full_text)
             rec = make_record("獎學金", award_title, final_url, full_text)
             rec.update({
                 "title": award_title,
@@ -253,8 +306,8 @@ def split_collective_award_notice(detail_url, parent_title, parent_deadline=""):
                 "target_level": "",
                 "eligible_grades": grades,
                 "eligible_departments": departments,
-                "deadline_date": deadline_fields(parent_deadline, full_text)[0],
-                "deadline_time": deadline_fields(parent_deadline, full_text)[1],
+                "deadline_date": parent_deadline_fields[0],
+                "deadline_time": parent_deadline_fields[1],
                 "deadline_text": parent_deadline,
                 "categories": categories,
                 "primary_category": categories[0],
@@ -287,11 +340,15 @@ def crawl_scholarship_table():
         deadline = clean(cells[3].get_text(" ", strip=True))
         if not title or title in {"獎學金名稱", "獎助學金名稱"} or len(title) < 5:
             continue
-        if title in seen:
-            continue
         if not any(k in title for k in ["獎學金", "獎助", "助學金", "獎助學金"]):
             continue
-        seen.add(title)
+        # Same title with a different deadline is a different round of the
+        # award, not a duplicate row.
+        row_deadline = deadline_fields(deadline)
+        seen_key = (title, row_deadline[0] or deadline)
+        if seen_key in seen:
+            continue
+        seen.add(seen_key)
         row_links = []
         for a in row.select("a[href]"):
             href = urljoin(final_url, a.get("href", ""))
@@ -322,9 +379,9 @@ def crawl_scholarship_table():
             "target_level": audience,
             "eligible_grades": eligible_grades,
             "eligible_departments": eligible_departments,
-            "deadline_date": deadline_fields(deadline, content)[0],
-            "deadline_time": deadline_fields(deadline, content)[1],
-            "deadline_text": deadline_fields(deadline, content)[2],
+            "deadline_date": row_deadline[0] or deadline_fields("", content)[0],
+            "deadline_time": row_deadline[1],
+            "deadline_text": row_deadline[2],
             "categories": categories,
             "primary_category": categories[0],
             "official_listing_url": LIST_URL,
@@ -350,8 +407,8 @@ def crawl_scholarship_table():
             if detail_page.get("fetch_status") == "ok":
                 linked_pages, linked_docs = crawl_related_pages(detail_page["links"], detail_page["url"])
                 detail_text = detail_page.get("full_text", "")
-                linked_text = "\\n".join(p["full_text"] for p in linked_pages if p["full_text"])
-                combined = "\\n".join(x for x in [content, detail_text, linked_text] if x)
+                linked_text = "\n".join(p["full_text"] for p in linked_pages if p["full_text"])
+                combined = "\n".join(x for x in [content, detail_text, linked_text] if x)
                 rec["full_text"] = combined
                 rec["summary"] = extractive_summary(combined)
                 rec["linked_pages"] = linked_pages
@@ -360,14 +417,14 @@ def crawl_scholarship_table():
                 rec["registration_links"] = [x for x in detail_page.get("links", []) if is_registration_link(x)]
                 rec["attachments"] = list({x["url"]: x for x in docs + [
                     x for x in detail_page.get("links", []) + linked_docs
-                    if re.search(r"\\.(pdf|docx?|xlsx?|pptx?)(?:$|[?#])", x.get("url", ""), re.I)
+                    if re.search(r"\.(pdf|docx?|xlsx?|pptx?)(?:$|[?#])", x.get("url", ""), re.I)
                 ]}.values())
                 rec["application_documents"] = rec["attachments"]
                 rec["detail_fetch_status"] = "ok"
             else:
                 rec["detail_fetch_status"] = detail_page.get("fetch_status", "error")
         records.append(rec)
-    return records
+    return dedupe_records(records)
 
 def run():
     return safe_source("獎學金", crawl_scholarship_table)

@@ -1,6 +1,8 @@
 from __future__ import annotations
 import re
+from datetime import datetime
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 from .common import safe_source, fetch, clean, make_record, extract_detail, extractive_summary, extract_pdf_text
 from .scholarships import classify, extract_dimensions, assess, deadline_fields
@@ -26,6 +28,31 @@ DEPARTMENT_LISTS = {
     "園藝學系": "https://website.ncyu.edu.tw/hortsci/Subject?nodeId=15113",
     "木質材料與設計學系": "https://website.ncyu.edu.tw/fps/Subject?nodeId=12515",
 }
+
+def current_academic_roc_year(today=None):
+    """Current ROC academic year (學年度 starts in August)."""
+    if today is None:
+        today = datetime.now(ZoneInfo("Asia/Taipei")).date()
+    elif isinstance(today, datetime):
+        today = today.date()
+    roc_year = today.year - 1911
+    return roc_year if today.month >= 8 else roc_year - 1
+
+
+_ACADEMIC_YEAR_RE = re.compile(r"(?<!\d)(1\d{2})(?:學年度|年度|年(?!\d)|[-－][12](?:學期)?)")
+
+
+def is_old_academic_year(title, today=None):
+    """True when every academic year mentioned in the title is in the past.
+
+    Derived from the current ROC academic year instead of a hard-coded
+    range that needs editing every year.  A title that also mentions the
+    current (or a future) academic year is kept, and a bare date such as
+    「114年12月15日截止」 does not count as an academic-year mention.
+    """
+    years = [int(year) for year in _ACADEMIC_YEAR_RE.findall(title or "")]
+    return bool(years) and max(years) < current_academic_roc_year(today)
+
 
 def deadline_from_text(text):
     text = clean(text or "")
@@ -79,8 +106,7 @@ def add_page_records(soup, page_url, source, scope, records, seen, detail_state)
         if re.search(r"(獎助學金|獎學金).{0,20}(設置要點|辦法)$", title) and not re.search(r"(申請公告|受理申請|申請自|申請至)", title):
             continue
         # Older academic-year notices are no longer current application opportunities.
-        old_year = re.search(r"(11[0-4])(?:學年度|年度|年|[-－][12])", title)
-        if old_year:
+        if is_old_academic_year(title):
             continue
         seen.add(href)
         detail_text = ""
@@ -129,13 +155,16 @@ def add_page_records(soup, page_url, source, scope, records, seen, detail_state)
         else:
             deadline_date = deadline_candidates[0] if deadline_candidates else ""
             deadline_text = title_deadline_text or detail_deadline_text
+        categories = classify(title, full_text, "")
         rec = make_record(source, title, href, full_text)
         rec.update({
             "source": source, "school_scope": scope, "list_text": title,
             "full_text": full_text, "summary": extractive_summary(full_text),
             "eligible_grades": grades, "eligible_departments": departments,
-            "categories": classify(title, full_text, ""),
-            "deadline_date": deadline_date, "deadline_text": deadline_text, "deadline_conflict_text": deadline_conflict_text,
+            "categories": categories,
+            "primary_category": categories[0],
+            "target_level": "", "detail_url": href,
+            "deadline_date": deadline_date, "deadline_time": "", "deadline_text": deadline_text, "deadline_conflict_text": deadline_conflict_text,
             "official_listing_url": LIST_URL, "detail_fetch_status": detail_status,
             "attachments": attachments, "application_documents": attachments,
             "attachment_texts": attachment_texts,

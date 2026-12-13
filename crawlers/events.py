@@ -74,7 +74,9 @@ def diagnose_selfstudy():
     url = "https://selfstudy.nchu.edu.tw/"
     html, final_url = fetch(url)
     soup = BeautifulSoup(html, "lxml")
-    records = crawl_listing("自主學習活動", url, max_details=25)
+    # Pass the already-fetched page through instead of fetching it again
+    # inside crawl_listing.
+    records = crawl_listing("自主學習活動", url, max_details=25, prefetched=(html, final_url))
     if not records:
         scripts = [x.get("src") for x in soup.select("script[src]") if x.get("src")]
         print({"selfstudy_diagnostic": {"final_url": final_url, "html_length": len(html),

@@ -4,8 +4,8 @@ import re
 from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 
-from .common import fetch, clean, extract_detail, extract_pdf_text, make_record, extractive_summary
-from .scholarships import assess, extract_dimensions, deadline_fields
+from .common import fetch, clean, extract_detail, extract_pdf_text, make_record, extractive_summary, is_registration_link
+from .scholarships import assess, classify, extract_dimensions, deadline_fields
 
 # Official NKNU scholarship and student-assistance entry points.
 LIST_PAGES = [
@@ -20,12 +20,21 @@ MAX_DETAILS = 80
 
 
 def is_pdf_link(link):
+    """True only for links that actually point at a PDF document.
+
+    A title mentioning 辦法/附件 or a URL merely containing the substring
+    "pdf" is not enough — those are usually HTML announcement pages.
+    Explicit file-download endpoints are accepted; extract_pdf_text still
+    verifies the downloaded bytes before parsing.
+    """
     title = clean(link.get("title", ""))
-    url = link.get("url", "")
-    return bool(re.search(r"\.pdf(?:$|[?#])", title, re.I)
-                or re.search(r"\.pdf(?:$|[?#])", url, re.I)
-                or re.search(r"(previewpdf|ajaxdownloadfile|downloadfile|pdf)", url, re.I)
-                or any(k in title for k in ("申請書", "辦法", "簡章", "附件", "作業要點")))
+    url = link.get("url", "") or ""
+    path = urlparse(url).path
+    return bool(
+        re.search(r"\.pdf$", path, re.I)
+        or re.search(r"\.pdf(?:$|[?#])", title, re.I)
+        or re.search(r"(previewpdf|ajaxdownloadfile|downloadfile)", url, re.I)
+    )
 
 
 def parse_deadline(text):
@@ -108,9 +117,12 @@ def crawl_nknu_scholarships():
         detail_text = detail.get("full_text", "") if detail.get("fetch_status") == "ok" else ""
         attachments = []
         attachment_texts = []
+        registration_links = []
         for link in detail.get("links", []):
             if is_pdf_link(link):
                 attachments.append(link)
+            elif is_registration_link(link):
+                registration_links.append(link)
         for attachment in attachments[:4]:
             text = extract_pdf_text(attachment["url"])
             if text:
@@ -127,6 +139,7 @@ def crawl_nknu_scholarships():
         deadline_date, deadline_text = parse_deadline(full_text)
         internal_board = item.get("listing_source", "") in ("高師大獎助學金一覽表", "高師大學生就學助學")
         school_scope = "nknu" if internal_board or re.search(r"(本校學生|本校在學|高師大學生|國立高雄師範大學學生)", full_text) else "external"
+        categories = classify(title, "", full_text)
         rec = make_record("高雄師範大學獎助學金", title, url, full_text)
         rec.update({
             "source": "高師大獎助學金",
@@ -136,15 +149,18 @@ def crawl_nknu_scholarships():
             "summary": extractive_summary(full_text),
             "eligible_grades": grades,
             "eligible_departments": departments,
-            "categories": [],
+            "categories": categories,
+            "primary_category": categories[0],
+            "target_level": "", "detail_url": url,
             "deadline_date": deadline_date,
+            "deadline_time": "",
             "deadline_text": deadline_text,
             "official_listing_url": LIST_PAGES[0][1],
             "detail_fetch_status": detail.get("fetch_status", "error"),
             "attachments": attachments,
             "application_documents": attachments,
             "attachment_texts": attachment_texts,
-            "registration_links": [],
+            "registration_links": registration_links,
             "listing_source": item.get("listing_source", ""),
         })
         rec.update(assess(full_text))

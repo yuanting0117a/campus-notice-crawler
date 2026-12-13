@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本機預覽組裝輸出（部署時由 workflow 產生）
+dist/
+
+# 暫存與系統檔
+*.tmp
+.DS_Store
