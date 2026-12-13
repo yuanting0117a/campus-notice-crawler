@@ -1,19 +1,26 @@
 from __future__ import annotations
 from datetime import datetime, timedelta
-from urllib.parse import urlencode, urljoin
+from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 import re
-from .common import SESSION
+from .common import fetch
+
+TAIPEI = ZoneInfo("Asia/Taipei")
+
+
+def now_taipei():
+    """Current time in Asia/Taipei (the Actions runner clock is UTC)."""
+    return datetime.now(TAIPEI)
 
 API = "https://www.taiwanbus.tw/eBUSPage/json/TimeTableAPIByWeek.aspx"
 BUS_HOME = "https://www.tcbus.com.tw/"
 
 def crawl_timetable():
-    query_date = (datetime.now() + timedelta(days=1)).strftime("%Y/%m/%d")
+    query_date = (now_taipei() + timedelta(days=1)).strftime("%Y/%m/%d")
     params = {"RouteId": "9015", "SearchDate": query_date, "inputType": "R01"}
-    response = SESSION.get(API, params=params, timeout=20)
-    response.raise_for_status()
-    soup = BeautifulSoup(response.text, "lxml")
+    html, _final_url = fetch(API, params=params)
+    soup = BeautifulSoup(html, "lxml")
     sections = []
     heading_nodes = []
     for string in soup.find_all(string=re.compile(r"9015\s*[-－]\s*[0A]\s*(往程|返程)")):
@@ -56,15 +63,14 @@ def crawl_timetable():
         "source_url": "https://www.taiwanbus.tw/eBUSPage/",
         "operator_url": BUS_HOME,
         "query_date": query_date,
-        "updated_at": datetime.now().astimezone().isoformat(),
+        "updated_at": now_taipei().isoformat(),
         "routes": sections,
         "notice": "班次可能因日期、例假日及業者調度調整；出發前請以官方即時資訊為準。"
     }
 
 def crawl_route_notices():
-    response = SESSION.get(BUS_HOME, timeout=20)
-    response.raise_for_status()
-    soup = BeautifulSoup(response.text, "lxml")
+    html, _final_url = fetch(BUS_HOME)
+    soup = BeautifulSoup(html, "lxml")
     notices = []
     for a in soup.select("a[href]"):
         title = " ".join(a.get_text(" ", strip=True).split())
@@ -75,9 +81,8 @@ def crawl_route_notices():
             continue
         notice = {"title": title or image_alt or "9015 路線公告", "url": href, "images": []}
         try:
-            page_response = SESSION.get(href, timeout=20)
-            page_response.raise_for_status()
-            page = BeautifulSoup(page_response.text, "lxml")
+            page_html, _page_url = fetch(href)
+            page = BeautifulSoup(page_html, "lxml")
             for img in page.select("img[src]"):
                 src = urljoin(href, img.get("src", ""))
                 alt = " ".join(img.get("alt", "").split())
@@ -87,7 +92,8 @@ def crawl_route_notices():
         except Exception as exc:
             notice["fetch_error"] = str(exc)
         notice["images"] = notice["images"][:1]
-        notices.append(notice)
+        if href not in {existing["url"] for existing in notices}:
+            notices.append(notice)
     return notices[:10]
 
 def run():
@@ -95,7 +101,7 @@ def run():
         "source": "臺灣公路客運即時動態資訊網（官方時刻表）",
         "source_url": "https://www.taiwanbus.tw/eBUSPage/",
         "operator_url": BUS_HOME,
-        "updated_at": datetime.now().astimezone().isoformat(),
+        "updated_at": now_taipei().isoformat(),
         "routes": [],
         "notices": [],
         "notice": "班次可能因日期、例假日及業者調度調整；出發前請以官方即時資訊為準。"
