@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-13T06:23:35.437990+00:00",
+  "run_at": "2026-12-13T07:43:25.869649+00:00",
   "events": [
     {
       "source": "圖書館活動",
-      "status": "error",
+      "status": "empty",
       "count": 0,
-      "error": "HTTPSConnectionPool(host='cal.lib.nchu.edu.tw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cal.lib.nchu.edu.tw', port=443) at 0x7df45354de80>, 'Connection to cal.lib.nchu.edu.tw timed out. (connect timeout=12)'))"
+      "error": null
     },
     {
       "source": "自主學習活動",
