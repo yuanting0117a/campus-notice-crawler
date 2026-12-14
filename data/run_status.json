@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-13T13:26:37.026107+00:00",
+  "run_at": "2026-12-14T05:04:24.734193+00:00",
   "events": [
     {
       "source": "圖書館活動",
@@ -60,7 +60,7 @@
     {
       "source": "獎學金",
       "status": "ok",
-      "count": 110,
+      "count": 111,
       "error": null,
       "warnings": [],
       "detail_pages_fetched": null,
@@ -79,7 +79,7 @@
       "detail_pages_fetched": 21,
       "internal_categories_crawled": 11,
       "department_boards_crawled": 6,
-      "attachment_count": 26
+      "attachment_count": 27
     },
     {
       "source": "高師大獎助學金",
