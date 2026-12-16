@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-15T16:49:33.185555+00:00",
+  "run_at": "2026-12-16T08:04:41.587392+00:00",
   "events": [
     {
       "source": "圖書館活動",
@@ -16,7 +16,7 @@
     {
       "source": "研習暨演講活動",
       "status": "ok",
-      "count": 11,
+      "count": 14,
       "error": null
     },
     {
@@ -84,7 +84,7 @@
     {
       "source": "高師大獎助學金",
       "status": "ok",
-      "count": 9,
+      "count": 10,
       "error": null,
       "warnings": [],
       "detail_pages_fetched": null,
@@ -94,11 +94,11 @@
     }
   ],
   "transit": {
-    "status": "stale_previous_data",
-    "timetable_status": "error",
+    "status": "image_only",
+    "timetable_status": "image_only",
     "routes": 0,
     "notice_count": 1,
-    "error": "官方 9015 時刻表頁面格式改變或暫無班次，保留上次成功資料。"
+    "error": null
   },
   "errors": []
 }
