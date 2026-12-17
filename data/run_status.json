@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T18:58:12.306557+00:00",
+  "run_at": "2026-12-17T00:57:27.216797+00:00",
   "events": [
     {
       "source": "圖書館活動",
@@ -94,11 +94,11 @@
     }
   ],
   "transit": {
-    "status": "stale_previous_data",
-    "timetable_status": "error",
+    "status": "image_only",
+    "timetable_status": "image_only",
     "routes": 0,
     "notice_count": 1,
-    "error": "官方 9015 時刻表頁面格式改變或暫無班次，保留上次成功資料。"
+    "error": null
   },
   "errors": []
 }
