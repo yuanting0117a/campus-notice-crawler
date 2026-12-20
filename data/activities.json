@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:56:37.967940+00:00",
+  "updated_at": "2026-12-20T10:48:39.794122+00:00",
   "timezone": "Asia/Taipei",
   "policy": "不去重；來源失敗時保留上次成功資料；原文優先於摘要。",
   "sources": [
     {
       "source": "圖書館活動",
       "status": "empty",
-      "checked_at": "2026-12-20T04:55:42.259845+00:00",
+      "checked_at": "2026-12-20T10:47:56.786267+00:00",
       "count": 0,
       "records": []
     },
     {
       "source": "自主學習活動",
       "status": "error",
-      "checked_at": "2026-12-20T04:55:50.843115+00:00",
+      "checked_at": "2026-12-20T10:48:00.398465+00:00",
       "count": 0,
       "records": [],
       "error": "HTTPSConnectionPool(host='selfstudy.nchu.edu.tw', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
@@ -22,7 +22,7 @@
     {
       "source": "研習暨演講活動",
       "status": "ok",
-      "checked_at": "2026-12-20T04:55:56.590283+00:00",
+      "checked_at": "2026-12-20T10:48:06.034894+00:00",
       "count": 20,
       "records": [
         {
@@ -48,7 +48,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.813387+00:00",
+          "last_checked": "2026-12-20T10:48:07.222571+00:00",
           "list_text": "活動時間：2026/10/15 09:00 至 2026/12/24 17:00\n報名期間：2026/08/06 09:00 至 2026/12/24 17:00\n名額資訊：人數上限： 300 已報名人數： 32 待審核人數： 0",
           "event_time": "2026/10/15 09:00 至 2026/12/24 17:00",
           "registration_time": "2026/08/06 09:00 至 2026/12/24 17:00",
@@ -77,7 +77,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.813485+00:00",
+          "last_checked": "2026-12-20T10:48:07.222782+00:00",
           "list_text": "活動時間：2026/12/23 14:40 至 2026/12/23 16:00\n報名期間：2026/12/09 15:00 至 2026/12/15 12:00\n名額資訊：人數上限： 180 已報名人數： 84 待審核人數： 0",
           "event_time": "2026/12/23 14:40 至 2026/12/23 16:00",
           "registration_time": "2026/12/09 15:00 至 2026/12/15 12:00",
@@ -106,7 +106,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.813562+00:00",
+          "last_checked": "2026-12-20T10:48:07.222860+00:00",
           "list_text": "活動時間：2026/12/27 08:40 至 2026/12/27 17:00\n報名期間：2026/10/27 00:00 至 2026/12/19 00:00\n名額資訊：人數上限： 100 已報名人數： 95 待審核人數： 2",
           "event_time": "2026/12/27 08:40 至 2026/12/27 17:00",
           "registration_time": "2026/10/27 00:00 至 2026/12/19 00:00",
@@ -135,7 +135,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.813636+00:00",
+          "last_checked": "2026-12-20T10:48:07.222934+00:00",
           "list_text": "活動時間：2026/12/29 08:30 至 2026/12/29 17:00\n報名期間：2026/11/24 10:00 至 2026/12/24 10:00\n名額資訊：人數上限： 25 已報名人數： 25 待審核人數： 0",
           "event_time": "2026/12/29 08:30 至 2026/12/29 17:00",
           "registration_time": "2026/11/24 10:00 至 2026/12/24 10:00",
@@ -164,7 +164,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.813710+00:00",
+          "last_checked": "2026-12-20T10:48:07.223121+00:00",
           "list_text": "活動時間：2027/01/05 14:00 至 2027/01/05 15:30\n報名期間：2026/12/16 08:00 至 2027/01/04 17:00\n名額資訊：人數上限： 30 已報名人數： 3 待審核人數： 0",
           "event_time": "2027/01/05 14:00 至 2027/01/05 15:30",
           "registration_time": "2026/12/16 08:00 至 2027/01/04 17:00",
@@ -193,7 +193,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.813782+00:00",
+          "last_checked": "2026-12-20T10:48:07.223359+00:00",
           "list_text": "活動時間：2027/01/06 13:30 至 2027/01/06 17:00\n報名期間：2026/12/15 10:00 至 2027/01/05 10:00\n名額資訊：人數上限： 25 已報名人數： 2 待審核人數： 0",
           "event_time": "2027/01/06 13:30 至 2027/01/06 17:00",
           "registration_time": "2026/12/15 10:00 至 2027/01/05 10:00",
@@ -222,7 +222,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.813853+00:00",
+          "last_checked": "2026-12-20T10:48:07.223531+00:00",
           "list_text": "活動時間：2027/01/14 08:30 至 2027/01/14 17:00\n報名期間：2026/12/22 10:00 至 2027/01/11 10:00\n名額資訊：人數上限： 25 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/01/14 08:30 至 2027/01/14 17:00",
           "registration_time": "2026/12/22 10:00 至 2027/01/11 10:00",
@@ -251,7 +251,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.813927+00:00",
+          "last_checked": "2026-12-20T10:48:07.223615+00:00",
           "list_text": "活動時間：2027/01/19 13:30 至 2027/01/19 16:30\n報名期間：2026/12/15 00:00 至 2026/12/31 12:00\n名額資訊：人數上限： 24 已報名人數： 0 待審核人數： 14",
           "event_time": "2027/01/19 13:30 至 2027/01/19 16:30",
           "registration_time": "2026/12/15 00:00 至 2026/12/31 12:00",
@@ -280,7 +280,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.813996+00:00",
+          "last_checked": "2026-12-20T10:48:07.223790+00:00",
           "list_text": "活動時間：2027/01/20 08:30 至 2027/01/20 17:00\n報名期間：2026/12/22 10:00 至 2027/01/13 10:00\n名額資訊：人數上限： 25 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/01/20 08:30 至 2027/01/20 17:00",
           "registration_time": "2026/12/22 10:00 至 2027/01/13 10:00",
@@ -309,7 +309,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814076+00:00",
+          "last_checked": "2026-12-20T10:48:07.223871+00:00",
           "list_text": "活動時間：2027/01/25 08:30 至 2027/01/25 17:00\n報名期間：2026/12/22 10:00 至 2027/01/20 10:00\n名額資訊：人數上限： 25 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/01/25 08:30 至 2027/01/25 17:00",
           "registration_time": "2026/12/22 10:00 至 2027/01/20 10:00",
@@ -338,7 +338,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814146+00:00",
+          "last_checked": "2026-12-20T10:48:07.224040+00:00",
           "list_text": "活動時間：2027/01/26 13:30 至 2027/01/26 16:30\n報名期間：2026/12/15 00:00 至 2026/12/31 00:00\n名額資訊：人數上限： 24 已報名人數： 0 待審核人數： 7",
           "event_time": "2027/01/26 13:30 至 2027/01/26 16:30",
           "registration_time": "2026/12/15 00:00 至 2026/12/31 00:00",
@@ -367,7 +367,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814214+00:00",
+          "last_checked": "2026-12-20T10:48:07.224123+00:00",
           "list_text": "活動時間：2027/02/16 14:00 至 2027/02/16 15:30\n報名期間：2027/01/06 00:00 至 2027/02/15 17:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/02/16 14:00 至 2027/02/16 15:30",
           "registration_time": "2027/01/06 00:00 至 2027/02/15 17:00",
@@ -396,7 +396,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814284+00:00",
+          "last_checked": "2026-12-20T10:48:07.224369+00:00",
           "list_text": "活動時間：2027/03/09 14:00 至 2027/03/09 15:30\n報名期間：2027/02/16 00:00 至 2027/03/08 17:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/03/09 14:00 至 2027/03/09 15:30",
           "registration_time": "2027/02/16 00:00 至 2027/03/08 17:00",
@@ -425,7 +425,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814352+00:00",
+          "last_checked": "2026-12-20T10:48:07.224555+00:00",
           "list_text": "活動時間：2027/04/13 14:00 至 2027/04/13 15:30\n報名期間：2027/03/10 00:00 至 2027/04/12 17:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/04/13 14:00 至 2027/04/13 15:30",
           "registration_time": "2027/03/10 00:00 至 2027/04/12 17:00",
@@ -454,7 +454,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814420+00:00",
+          "last_checked": "2026-12-20T10:48:07.224746+00:00",
           "list_text": "活動時間：2027/05/04 14:00 至 2027/05/04 15:30\n報名期間：2027/04/14 00:00 至 2027/05/03 17:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/05/04 14:00 至 2027/05/04 15:30",
           "registration_time": "2027/04/14 00:00 至 2027/05/03 17:00",
@@ -483,7 +483,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814488+00:00",
+          "last_checked": "2026-12-20T10:48:07.224829+00:00",
           "list_text": "活動時間：2027/06/08 14:00 至 2027/06/08 15:30\n報名期間：2027/05/05 00:00 至 2027/06/07 17:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/06/08 14:00 至 2027/06/08 15:30",
           "registration_time": "2027/05/05 00:00 至 2027/06/07 17:00",
@@ -512,7 +512,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814556+00:00",
+          "last_checked": "2026-12-20T10:48:07.224896+00:00",
           "list_text": "活動時間：2027/07/06 14:00 至 2027/07/06 15:30\n報名期間：2027/06/09 00:00 至 2027/07/05 17:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/07/06 14:00 至 2027/07/06 15:30",
           "registration_time": "2027/06/09 00:00 至 2027/07/05 17:00",
@@ -541,7 +541,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814625+00:00",
+          "last_checked": "2026-12-20T10:48:07.225101+00:00",
           "list_text": "活動時間：2027/08/10 14:00 至 2027/08/10 15:30\n報名期間：2027/07/07 00:00 至 2027/08/09 17:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/08/10 14:00 至 2027/08/10 15:30",
           "registration_time": "2027/07/07 00:00 至 2027/08/09 17:00",
@@ -570,7 +570,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814698+00:00",
+          "last_checked": "2026-12-20T10:48:07.225355+00:00",
           "list_text": "活動時間：2027/09/07 14:00 至 2027/09/07 15:30\n報名期間：2027/08/11 00:00 至 2027/09/06 17:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/09/07 14:00 至 2027/09/07 15:30",
           "registration_time": "2027/08/11 00:00 至 2027/09/06 17:00",
@@ -599,7 +599,7 @@
           "important_notes": [
             "審核"
           ],
-          "last_checked": "2026-12-20T04:55:57.814768+00:00",
+          "last_checked": "2026-12-20T10:48:07.225425+00:00",
           "list_text": "活動時間：2027/10/05 14:00 至 2027/10/05 15:30\n報名期間：2027/09/08 00:00 至 2027/10/04 17:00\n名額資訊：人數上限： 30 已報名人數： 0 待審核人數： 0",
           "event_time": "2027/10/05 14:00 至 2027/10/05 15:30",
           "registration_time": "2027/09/08 00:00 至 2027/10/04 17:00",
@@ -610,7 +610,7 @@
     {
       "source": "學校最新公告",
       "status": "ok",
-      "checked_at": "2026-12-20T04:55:57.814783+00:00",
+      "checked_at": "2026-12-20T10:48:07.225542+00:00",
       "count": 50,
       "records": [
         {
@@ -630,7 +630,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023647+00:00",
+          "last_checked": "2026-12-20T10:48:09.159728+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -658,7 +658,7 @@
           ],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023685+00:00",
+          "last_checked": "2026-12-20T10:48:09.159763+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -680,7 +680,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023702+00:00",
+          "last_checked": "2026-12-20T10:48:09.159779+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -697,7 +697,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023717+00:00",
+          "last_checked": "2026-12-20T10:48:09.159794+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -719,7 +719,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023749+00:00",
+          "last_checked": "2026-12-20T10:48:09.159824+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -736,7 +736,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023764+00:00"
+          "last_checked": "2026-12-20T10:48:09.159838+00:00"
         },
         {
           "source": "學校最新公告",
@@ -750,7 +750,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023782+00:00"
+          "last_checked": "2026-12-20T10:48:09.159854+00:00"
         },
         {
           "source": "學校最新公告",
@@ -764,7 +764,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023797+00:00"
+          "last_checked": "2026-12-20T10:48:09.159868+00:00"
         },
         {
           "source": "學校最新公告",
@@ -778,7 +778,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023826+00:00"
+          "last_checked": "2026-12-20T10:48:09.159895+00:00"
         },
         {
           "source": "學校最新公告",
@@ -792,7 +792,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023840+00:00"
+          "last_checked": "2026-12-20T10:48:09.159908+00:00"
         },
         {
           "source": "學校最新公告",
@@ -806,7 +806,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023854+00:00"
+          "last_checked": "2026-12-20T10:48:09.159921+00:00"
         },
         {
           "source": "學校最新公告",
@@ -820,7 +820,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023868+00:00"
+          "last_checked": "2026-12-20T10:48:09.159933+00:00"
         },
         {
           "source": "學校最新公告",
@@ -834,7 +834,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023881+00:00"
+          "last_checked": "2026-12-20T10:48:09.159945+00:00"
         },
         {
           "source": "學校最新公告",
@@ -848,7 +848,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023894+00:00"
+          "last_checked": "2026-12-20T10:48:09.159957+00:00"
         },
         {
           "source": "學校最新公告",
@@ -862,7 +862,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023915+00:00"
+          "last_checked": "2026-12-20T10:48:09.159977+00:00"
         },
         {
           "source": "學校最新公告",
@@ -876,7 +876,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023928+00:00"
+          "last_checked": "2026-12-20T10:48:09.159990+00:00"
         },
         {
           "source": "學校最新公告",
@@ -890,7 +890,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023951+00:00"
+          "last_checked": "2026-12-20T10:48:09.160013+00:00"
         },
         {
           "source": "學校最新公告",
@@ -904,7 +904,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023967+00:00"
+          "last_checked": "2026-12-20T10:48:09.160028+00:00"
         },
         {
           "source": "學校最新公告",
@@ -918,7 +918,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023981+00:00"
+          "last_checked": "2026-12-20T10:48:09.160042+00:00"
         },
         {
           "source": "學校最新公告",
@@ -932,7 +932,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.023994+00:00"
+          "last_checked": "2026-12-20T10:48:09.160054+00:00"
         },
         {
           "source": "學校最新公告",
@@ -946,7 +946,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024008+00:00"
+          "last_checked": "2026-12-20T10:48:09.160067+00:00"
         },
         {
           "source": "學校最新公告",
@@ -960,7 +960,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024029+00:00"
+          "last_checked": "2026-12-20T10:48:09.160079+00:00"
         },
         {
           "source": "學校最新公告",
@@ -974,7 +974,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024043+00:00"
+          "last_checked": "2026-12-20T10:48:09.160091+00:00"
         },
         {
           "source": "學校最新公告",
@@ -988,7 +988,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024058+00:00"
+          "last_checked": "2026-12-20T10:48:09.160105+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1002,7 +1002,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024089+00:00"
+          "last_checked": "2026-12-20T10:48:09.160137+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1016,7 +1016,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024106+00:00"
+          "last_checked": "2026-12-20T10:48:09.160153+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1030,7 +1030,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024150+00:00"
+          "last_checked": "2026-12-20T10:48:09.160193+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1044,7 +1044,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024164+00:00"
+          "last_checked": "2026-12-20T10:48:09.160207+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1058,7 +1058,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024177+00:00"
+          "last_checked": "2026-12-20T10:48:09.160219+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1072,7 +1072,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024192+00:00"
+          "last_checked": "2026-12-20T10:48:09.160233+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1086,7 +1086,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024206+00:00"
+          "last_checked": "2026-12-20T10:48:09.160254+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1100,7 +1100,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024231+00:00"
+          "last_checked": "2026-12-20T10:48:09.160278+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1114,7 +1114,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024302+00:00"
+          "last_checked": "2026-12-20T10:48:09.160346+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1128,7 +1128,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024409+00:00"
+          "last_checked": "2026-12-20T10:48:09.160447+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1142,7 +1142,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024422+00:00"
+          "last_checked": "2026-12-20T10:48:09.160460+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1156,7 +1156,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024477+00:00"
+          "last_checked": "2026-12-20T10:48:09.160513+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1170,7 +1170,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024543+00:00"
+          "last_checked": "2026-12-20T10:48:09.160575+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1184,7 +1184,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024612+00:00"
+          "last_checked": "2026-12-20T10:48:09.160641+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1198,7 +1198,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024654+00:00"
+          "last_checked": "2026-12-20T10:48:09.160682+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1212,7 +1212,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024711+00:00"
+          "last_checked": "2026-12-20T10:48:09.160738+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1226,7 +1226,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024770+00:00"
+          "last_checked": "2026-12-20T10:48:09.160795+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1240,7 +1240,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024784+00:00"
+          "last_checked": "2026-12-20T10:48:09.160809+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1254,7 +1254,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024797+00:00"
+          "last_checked": "2026-12-20T10:48:09.160822+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1268,7 +1268,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024815+00:00"
+          "last_checked": "2026-12-20T10:48:09.160838+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1282,7 +1282,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024855+00:00"
+          "last_checked": "2026-12-20T10:48:09.160877+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1296,7 +1296,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024895+00:00"
+          "last_checked": "2026-12-20T10:48:09.160915+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1310,7 +1310,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024913+00:00"
+          "last_checked": "2026-12-20T10:48:09.160933+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1324,7 +1324,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024955+00:00"
+          "last_checked": "2026-12-20T10:48:09.160972+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1338,7 +1338,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024977+00:00"
+          "last_checked": "2026-12-20T10:48:09.160993+00:00"
         },
         {
           "source": "學校最新公告",
@@ -1352,14 +1352,14 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:01.024992+00:00"
+          "last_checked": "2026-12-20T10:48:09.161008+00:00"
         }
       ]
     },
     {
       "source": "生涯發展與實習",
       "status": "ok",
-      "checked_at": "2026-12-20T04:56:10.155880+00:00",
+      "checked_at": "2026-12-20T10:48:12.912844+00:00",
       "count": 50,
       "records": [
         {
@@ -1374,7 +1374,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.400831+00:00",
+          "last_checked": "2026-12-20T10:48:13.884530+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -1391,7 +1391,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.400869+00:00",
+          "last_checked": "2026-12-20T10:48:13.884562+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -1408,7 +1408,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.400886+00:00",
+          "last_checked": "2026-12-20T10:48:13.884578+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -1425,7 +1425,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.400905+00:00",
+          "last_checked": "2026-12-20T10:48:13.884596+00:00",
           "linked_pages": [
             {
               "title": "租屋資訊(學安室)",
@@ -1449,7 +1449,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.400923+00:00",
+          "last_checked": "2026-12-20T10:48:13.884613+00:00",
           "linked_pages": [
             {
               "title": "租屋資訊(學安室)",
@@ -1473,7 +1473,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.400944+00:00"
+          "last_checked": "2026-12-20T10:48:13.884633+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1487,7 +1487,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.400963+00:00"
+          "last_checked": "2026-12-20T10:48:13.884650+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1501,7 +1501,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.400981+00:00"
+          "last_checked": "2026-12-20T10:48:13.884667+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1515,7 +1515,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401000+00:00"
+          "last_checked": "2026-12-20T10:48:13.884686+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1529,7 +1529,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401028+00:00"
+          "last_checked": "2026-12-20T10:48:13.884704+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1543,7 +1543,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401044+00:00"
+          "last_checked": "2026-12-20T10:48:13.884719+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1557,7 +1557,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401061+00:00"
+          "last_checked": "2026-12-20T10:48:13.884736+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1571,7 +1571,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401078+00:00"
+          "last_checked": "2026-12-20T10:48:13.884752+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1585,7 +1585,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401095+00:00"
+          "last_checked": "2026-12-20T10:48:13.884768+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1599,7 +1599,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401113+00:00"
+          "last_checked": "2026-12-20T10:48:13.884787+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1613,7 +1613,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401132+00:00"
+          "last_checked": "2026-12-20T10:48:13.884806+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1627,7 +1627,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401149+00:00"
+          "last_checked": "2026-12-20T10:48:13.884824+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1641,7 +1641,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401169+00:00"
+          "last_checked": "2026-12-20T10:48:13.884845+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1655,7 +1655,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401189+00:00"
+          "last_checked": "2026-12-20T10:48:13.884864+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1669,7 +1669,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401205+00:00"
+          "last_checked": "2026-12-20T10:48:13.884880+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1683,7 +1683,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401222+00:00"
+          "last_checked": "2026-12-20T10:48:13.884897+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1697,7 +1697,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401241+00:00"
+          "last_checked": "2026-12-20T10:48:13.884917+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1711,7 +1711,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401257+00:00"
+          "last_checked": "2026-12-20T10:48:13.884934+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1725,7 +1725,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401275+00:00"
+          "last_checked": "2026-12-20T10:48:13.884953+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1739,7 +1739,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401291+00:00"
+          "last_checked": "2026-12-20T10:48:13.884969+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1753,7 +1753,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401308+00:00"
+          "last_checked": "2026-12-20T10:48:13.884985+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1767,7 +1767,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401323+00:00"
+          "last_checked": "2026-12-20T10:48:13.885001+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1781,7 +1781,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401340+00:00"
+          "last_checked": "2026-12-20T10:48:13.885017+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1795,7 +1795,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401357+00:00"
+          "last_checked": "2026-12-20T10:48:13.885032+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1809,7 +1809,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401373+00:00"
+          "last_checked": "2026-12-20T10:48:13.885049+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1823,7 +1823,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401389+00:00"
+          "last_checked": "2026-12-20T10:48:13.885064+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1837,7 +1837,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401405+00:00"
+          "last_checked": "2026-12-20T10:48:13.885080+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1851,7 +1851,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401423+00:00"
+          "last_checked": "2026-12-20T10:48:13.885098+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1865,7 +1865,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401438+00:00"
+          "last_checked": "2026-12-20T10:48:13.885113+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1879,7 +1879,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401455+00:00"
+          "last_checked": "2026-12-20T10:48:13.885129+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1893,7 +1893,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401471+00:00"
+          "last_checked": "2026-12-20T10:48:13.885146+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1907,7 +1907,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401486+00:00"
+          "last_checked": "2026-12-20T10:48:13.885161+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1921,7 +1921,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401512+00:00"
+          "last_checked": "2026-12-20T10:48:13.885187+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1935,7 +1935,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401534+00:00"
+          "last_checked": "2026-12-20T10:48:13.885209+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1949,7 +1949,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401549+00:00"
+          "last_checked": "2026-12-20T10:48:13.885225+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1963,7 +1963,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401566+00:00"
+          "last_checked": "2026-12-20T10:48:13.885250+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1977,7 +1977,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401583+00:00"
+          "last_checked": "2026-12-20T10:48:13.885267+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -1991,7 +1991,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401599+00:00"
+          "last_checked": "2026-12-20T10:48:13.885283+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -2005,7 +2005,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401616+00:00"
+          "last_checked": "2026-12-20T10:48:13.885299+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -2019,7 +2019,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401631+00:00"
+          "last_checked": "2026-12-20T10:48:13.885314+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -2033,7 +2033,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401649+00:00"
+          "last_checked": "2026-12-20T10:48:13.885332+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -2047,7 +2047,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401664+00:00"
+          "last_checked": "2026-12-20T10:48:13.885347+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -2063,7 +2063,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401680+00:00"
+          "last_checked": "2026-12-20T10:48:13.885364+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -2077,7 +2077,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401700+00:00"
+          "last_checked": "2026-12-20T10:48:13.885384+00:00"
         },
         {
           "source": "生涯發展與實習",
@@ -2091,21 +2091,21 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:11.401716+00:00"
+          "last_checked": "2026-12-20T10:48:13.885400+00:00"
         }
       ]
     },
     {
       "source": "國際交流與交換",
       "status": "ok",
-      "checked_at": "2026-12-20T04:56:13.506123+00:00",
+      "checked_at": "2026-12-20T10:48:15.810038+00:00",
       "count": 2,
       "records": [
         {
           "source": "國際交流與交換",
           "title": "興大學位生獎學金",
           "url": "https://oia.nchu.edu.tw/index.php/zh/4-current-student-tw/4-1-international-degree-and-dual-degree-students-tw/4-1-2-current-students-tw/4-1-2-5-scholarship-tw",
-          "full_text": "▶ 興大外國學生獎學金 | ▶ 興大菁英獎學金 | ▶ 外國學生 TA 教學獎助金 | ▶ 外籍學生華語文獎學金 獎學金種類 國立中興大學外國學生獎學金 提供單位：國立中興大學 獎助金額 本校外國學生獎學金分為1.學雜費減免及2.每月獎助金兩項： 1. 學雜費減免： 分為 部分減免(同本校一般生收費標準)及全額減免 ，但不含保險、住宿及電腦使用等相關費用。 2. 每月獎助金： 六千元或八千元。(獎助金名額有限) 上述第一及第二項目，申請者可分別或同時獲得；獎學金須每年申請，逐年審查。 詳細內容請查閱(113學年度申請開始適用)： 國立中興大學外國學位生獎學金實施辦法 新生申請 ☆ 申請時間 ： 依本校外國學生申請入學時間辦理 2026秋季班：1月15日~3月20日 2027春季班：8月15日~9月30日 ☆ 申請資格 ： 凡依本校外國學生申請入學方式申請者皆可申請。 ☆ 獲獎期限 ： 秋季班：9月至次年7月 春季班：2月至7月 ☆ 申請說明 ： 請於線上入學申請中點選「是否申請興大獎學金」一欄 ☆ 獎 學金結果公告： 秋季班新生：每年5月30日左右 春季班新生：12月16日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 碩士及博士： 前二學期平均成績達80分以上，但入學未滿一學年者 ，以前一學期成績計。 *春季班新生入學未滿一學期者，以其他有利審查文件審查。 ☆ 獲獎期限： 當年度8月至次年7月(每年皆須重新申請下一學年度的獎學金) 最長獲獎年限：大學部四年(獸醫系五年)、碩士班兩年、博士班四年(逕讀博班五年)。 *為保障 113 學年前入學在校生權益，在校生仍可適用舊規則：受獎年限不限。 ☆ 申請資 料： (一)獎學金申請表 (二)在校歷年官方學業成績單 (三)推薦信須由申請者的指導教授、授課老師或系主任填寫。（請在系統上填入教授的電子郵件地址；提交申請後，系統會自動將推薦信寄送給您的教授，請務必提醒您的教授完成推薦信。） (四)其他有利審查之證明文件(可依自身情況上傳研究成果或研究計畫、活動與培訓參與證明、學術或專業證照、語言能力證明（如華語學習紀錄）及志工或社會服務相關文件等補充資料，以強化申請內容並提升審查排序；鼓勵提供任何能展現學習投入、研究潛力及整體申請條件之資料，以利審查作業進行。 ☆ 審核過程： 申請書、申請人成績單及推薦信繳齊後會送由各系所逕行審查排名，之後送往各學院評估獎學金排序後再提交給國立中興大學獎學金評審委員會。獎學金決審結論及會議紀錄會由校長批准後公告。 ☆ 獎 學金結果公告： 在校生:每年5月30日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 興大菁英獎學金 (NCHU Elite Scholarship) 為配合教育部「新南向培英專案」，吸引東南亞及南亞國家優秀大學講師來臺攻讀博士學位，培育新南向地區高等教育人才，並強化本校國際化發展，特訂定 《國立中興大學菁英獎學金申請要點》 。 申請資格 目前任職大學講師以上且獲所屬學校推薦申請攻讀本校博士班者，已得本校教授同意指導尤佳。申請者所屬或任職校之國籍限 新南向政策18國 以及非洲國家等。 *註: 須具有 講師證明 與 任教學校校長推薦函 。 申請就讀本校 全英語授課學程 之學生，經推薦後，將有機會獲得教育部「培英獎學金」(名額有限)。 申請方式 請於線上 入學申請 中點選「是否申請菁英獎學金」一欄 ※必須上傳由任教學校所開立 講師證明 ※第一位推薦人(線上推薦函)須為申請者目前任教學校之校長。 獎學金類別 教育部「培英獎學金」-每學年度 秋季班 。 (限全英語授課學程) 興大「菁英獎學金」-每學年度春季班、秋季班。 (不限系所) 獎學金額 每月新台幣25,000元。 (獎學金包含學雜費部分減免，需繳交臺灣一般生學雜費) 受獎名額 每學年至多5名。 受獎期間 入學首3年。(續領最低標準: 前一學年度平均成績需達80分) ※ 受獎生請於每學期開學前完成 註冊 、並使用獎學金線上申請系統 申請續領 ，需上傳 「上學期成績單之影本」、「效期內ARC」及「註冊繳費證明」 ，以確認續領。 研究生無修習任何課程，正在撰寫論文者，請於線上申請時填寫推薦人，送出申請後，系統會自動寄發推薦函邀請信給推薦人，需提醒推薦人協助完成推薦函。 續領申請： 系統連結 系統使用說明： 檔案連結 其他事項 除上述項目外，其申請及審查程序、發放方式、獎助原則、委員會組成等未盡事宜，比照 「 國立中興大學外國學位生獎學金實施辦法 」 辦理。 國立中興大學外國學生 TA 教學獎助金 提供單位：國立中興大學 ◆獎助細節： 申請資格：本校外國博、碩士在學學生。 詳細內容：擔任教師教學助理 並完成TA知能研習工作坊 ，表現優異者將於獲獎生註冊後，每月發放新臺幣五千元獎助學金，一學期總額兩萬元，學期結束後將頒發服務證明書。 獲獎期限：春季班-3~6月；秋季班9~12月 (4個月)。 ◆ 申請流程 ： 115-1學期 申請時間： 2026.07.21- 2026.07.27 (已結束) 申請系統：僅外生可申請，請改至 英文網頁申請 ► FAQ ► 如果您是授課教師： 我想要TA，但沒有人選：請於 即日起至7月17日填寫TA需求調查表單 (已截止)，描述您要找TA協助的課程資訊、對TA的條件要求 (如科系、語言能力、人格特質等) ，國際處會將您的課程資訊及條件轉達給學生，若有學生想擔任您的TA，由您進行面試或後續接洽，確認人選後再請學生於 7/21-7/27 期間至國際處官網線上系統申請 我已經有想要的TA人選：若您已有屬意人選，您不必填表單，直接請您選定的TA人選於 7/21-7/27 期間至國際處官網線上系統申請，☆授課教師需於 8/3-8/6 期間到申請系統上確認 TA初選 。 ► 申請簡章-教師 (中文版) ►Click here to download the brochure (for professor) ► 如果您是外籍學生： ☆ 學生必須先跟授課老師達成協議擔任課程TA →請於申請期間至系統完成申請 (7/21-7/27) →國際處發信請授課教師確認 (8/3-8/6) →國際處審核資格 →公布結果 →參加 TA知能研習 ☆所有獲獎者必須參加由國際事務處舉辦的TA知能研習工作坊，時間將另行透過電子郵件通知獲獎者。 ► Click here to download the brochure (for student) ► \u0016Click here to download the application guideline (for student) ★TA候選名單: LINK (9/21 公告更新) ※由於目前人工加退選作業尚未結束， 目前選課人數低於15人之課程（以螢光標記） ，需待 9/29 與課務組確認最終開課結果後，再公告正式獲獎名單 。 ★TA獲獎名單: LINK (9/29 公告更新) Top 外籍學生華語文獎學金 更多資訊請按 這邊\n獎學金 詳細內容 點擊數: 31304 興大學位生獎學金 ▶ 興大外國學生獎學金 | ▶ 興大菁英獎學金 | ▶ 外國學生 TA 教學獎助金 | ▶ 外籍學生華語文獎學金 獎學金種類 國立中興大學外國學生獎學金 提供單位：國立中興大學 獎助金額 本校外國學生獎學金分為1.學雜費減免及2.每月獎助金兩項： 1. 學雜費減免： 分為 部分減免(同本校一般生收費標準)及全額減免 ，但不含保險、住宿及電腦使用等相關費用。 2. 每月獎助金： 六千元或八千元。(獎助金名額有限) 上述第一及第二項目，申請者可分別或同時獲得；獎學金須每年申請，逐年審查。 詳細內容請查閱(113學年度申請開始適用)： 國立中興大學外國學位生獎學金實施辦法 新生申請 ☆ 申請時間 ： 依本校外國學生申請入學時間辦理 2026秋季班：1月15日~3月20日 2027春季班：8月15日~9月30日 ☆ 申請資格 ： 凡依本校外國學生申請入學方式申請者皆可申請。 ☆ 獲獎期限 ： 秋季班：9月至次年7月 春季班：2月至7月 ☆ 申請說明 ： 請於線上入學申請中點選「是否申請興大獎學金」一欄 ☆ 獎 學金結果公告： 秋季班新生：每年5月30日左右 春季班新生：12月16日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 碩士及博士： 前二學期平均成績達80分以上，但入學未滿一學年者 ，以前一學期成績計。 *春季班新生入學未滿一學期者，以其他有利審查文件審查。 ☆ 獲獎期限： 當年度8月至次年7月(每年皆須重新申請下一學年度的獎學金) 最長獲獎年限：大學部四年(獸醫系五年)、碩士班兩年、博士班四年(逕讀博班五年)。 *為保障 113 學年前入學在校生權益，在校生仍可適用舊規則：受獎年限不限。 ☆ 申請資 料： (一)獎學金申請表 (二)在校歷年官方學業成績單 (三)推薦信須由申請者的指導教授、授課老師或系主任填寫。（請在系統上填入教授的電子郵件地址；提交申請後，系統會自動將推薦信寄送給您的教授，請務必提醒您的教授完成推薦信。） (四)其他有利審查之證明文件(可依自身情況上傳研究成果或研究計畫、活動與培訓參與證明、學術或專業證照、語言能力證明（如華語學習紀錄）及志工或社會服務相關文件等補充資料，以強化申請內容並提升審查排序；鼓勵提供任何能展現學習投入、研究潛力及整體申請條件之資料，以利審查作業進行。 ☆ 審核過程： 申請書、申請人成績單及推薦信繳齊後會送由各系所逕行審查排名，之後送往各學院評估獎學金排序後再提交給國立中興大學獎學金評審委員會。獎學金決審結論及會議紀錄會由校長批准後公告。 ☆ 獎 學金結果公告： 在校生:每年5月30日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 興大菁英獎學金 (NCHU Elite Scholarship) 為配合教育部「新南向培英專案」，吸引東南亞及南亞國家優秀大學講師來臺攻讀博士學位，培育新南向地區高等教育人才，並強化本校國際化發展，特訂定 《國立中興大學菁英獎學金申請要點》 。 申請資格 目前任職大學講師以上且獲所屬學校推薦申請攻讀本校博士班者，已得本校教授同意指導尤佳。申請者所屬或任職校之國籍限 新南向政策18國 以及非洲國家等。 *註: 須具有 講師證明 與 任教學校校長推薦函 。 申請就讀本校 全英語授課學程 之學生，經推薦後，將有機會獲得教育部「培英獎學金」(名額有限)。 申請方式 請於線上 入學申請 中點選「是否申請菁英獎學金」一欄 ※必須上傳由任教學校所開立 講師證明 ※第一位推薦人(線上推薦函)須為申請者目前任教學校之校長。 獎學金類別 教育部「培英獎學金」-每學年度 秋季班 。 (限全英語授課學程) 興大「菁英獎學金」-每學年度春季班、秋季班。 (不限系所) 獎學金額 每月新台幣25,000元。 (獎學金包含學雜費部分減免，需繳交臺灣一般生學雜費) 受獎名額 每學年至多5名。 受獎期間 入學首3年。(續領最低標準: 前一學年度平均成績需達80分) ※ 受獎生請於每學期開學前完成 註冊 、並使用獎學金線上申請系統 申請續領 ，需上傳 「上學期成績單之影本」、「效期內ARC」及「註冊繳費證明」 ，以確認續領。 研究生無修習任何課程，正在撰寫論文者，請於線上申請時填寫推薦人，送出申請後，系統會自動寄發推薦函邀請信給推薦人，需提醒推薦人協助完成推薦函。 續領申請： 系統連結 系統使用說明： 檔案連結 其他事項 除上述項目外，其申請及審查程序、發放方式、獎助原則、委員會組成等未盡事宜，比照 「 國立中興大學外國學位生獎學金實施辦法 」 辦理。 國立中興大學外國學生 TA 教學獎助金 提供單位：國立中興大學 ◆獎助細節： 申請資格：本校外國博、碩士在學學生。 詳細內容：擔任教師教學助理 並完成TA知能研習工作坊 ，表現優異者將於獲獎生註冊後，每月發放新臺幣五千元獎助學金，一學期總額兩萬元，學期結束後將頒發服務證明書。 獲獎期限：春季班-3~6月；秋季班9~12月 (4個月)。 ◆ 申請流程 ： 115-1學期 申請時間： 2026.07.21- 2026.07.27 (已結束) 申請系統：僅外生可申請，請改至 英文網頁申請 ► FAQ ► 如果您是授課教師： 我想要TA，但沒有人選：請於 即日起至7月17日填寫TA需求調查表單 (已截止)，描述您要找TA協助的課程資訊、對TA的條件要求 (如科系、語言能力、人格特質等) ，國際處會將您的課程資訊及條件轉達給學生，若有學生想擔任您的TA，由您進行面試或後續接洽，確認人選後再請學生於 7/21-7/27 期間至國際處官網線上系統申請 我已經有想要的TA人選：若您已有屬意人選，您不必填表單，直接請您選定的TA人選於 7/21-7/27 期間至國際處官網線上系統申請，☆授課教師需於 8/3-8/6 期間到申請系統上確認 TA初選 。 ► 申請簡章-教師 (中文版) ►Click here to download the brochure (for professor) ► 如果您是外籍學生： ☆ 學生必須先跟授課老師達成協議擔任課程TA →請於申請期間至系統完成申請 (7/21-7/27) →國際處發信請授課教師確認 (8/3-8/6) →國際處審核資格 →公布結果 →參加 TA知能研習 ☆所有獲獎者必須參加由國際事務處舉辦的TA知能研習工作坊，時間將另行透過電子郵件通知獲獎者。 ► Click here to download the brochure (for student) ► \u0016Click here to download the application guideline (for student) ★TA候選名單: LINK (9/21 公告更新) ※由於目前人工加退選作業尚未結束， 目前選課人數低於15人之課程（以螢光標記） ，需待 9/29 與課務組確認最終開課結果後，再公告正式獲獎名單 。 ★TA獲獎名單: LINK (9/29 公告更新) Top 外籍學生華語文獎學金 更多資訊請按 這邊 Top 隱私聲明 | 資訊安全 | 網站導覽 | 智財宣導 | 聯絡我們 |\n興大學位生獎學金 ▶ 興大外國學生獎學金 | ▶ 興大菁英獎學金 | ▶ 外國學生 TA 教學獎助金 | ▶ 外籍學生華語文獎學金 獎學金種類 國立中興大學外國學生獎學金 提供單位：國立中興大學 獎助金額 本校外國學生獎學金分為1.學雜費減免及2.每月獎助金兩項： 1. 學雜費減免： 分為 部分減免(同本校一般生收費標準)及全額減免 ，但不含保險、住宿及電腦使用等相關費用。 2. 每月獎助金： 六千元或八千元。(獎助金名額有限) 上述第一及第二項目，申請者可分別或同時獲得；獎學金須每年申請，逐年審查。 詳細內容請查閱(113學年度申請開始適用)： 國立中興大學外國學位生獎學金實施辦法 新生申請 ☆ 申請時間 ： 依本校外國學生申請入學時間辦理 2026秋季班：1月15日~3月20日 2027春季班：8月15日~9月30日 ☆ 申請資格 ： 凡依本校外國學生申請入學方式申請者皆可申請。 ☆ 獲獎期限 ： 秋季班：9月至次年7月 春季班：2月至7月 ☆ 申請說明 ： 請於線上入學申請中點選「是否申請興大獎學金」一欄 ☆ 獎 學金結果公告： 秋季班新生：每年5月30日左右 春季班新生：12月16日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 碩士及博士： 前二學期平均成績達80分以上，但入學未滿一學年者 ，以前一學期成績計。 *春季班新生入學未滿一學期者，以其他有利審查文件審查。 ☆ 獲獎期限： 當年度8月至次年7月(每年皆須重新申請下一學年度的獎學金) 最長獲獎年限：大學部四年(獸醫系五年)、碩士班兩年、博士班四年(逕讀博班五年)。 *為保障 113 學年前入學在校生權益，在校生仍可適用舊規則：受獎年限不限。 ☆ 申請資 料： (一)獎學金申請表 (二)在校歷年官方學業成績單 (三)推薦信須由申請者的指導教授、授課老師或系主任填寫。（請在系統上填入教授的電子郵件地址；提交申請後，系統會自動將推薦信寄送給您的教授，請務必提醒您的教授完成推薦信。） (四)其他有利審查之證明文件(可依自身情況上傳研究成果或研究計畫、活動與培訓參與證明、學術或專業證照、語言能力證明（如華語學習紀錄）及志工或社會服務相關文件等補充資料，以強化申請內容並提升審查排序；鼓勵提供任何能展現學習投入、研究潛力及整體申請條件之資料，以利審查作業進行。 ☆ 審核過程： 申請書、申請人成績單及推薦信繳齊後會送由各系所逕行審查排名，之後送往各學院評估獎學金排序後再提交給國立中興大學獎學金評審委員會。獎學金決審結論及會議紀錄會由校長批准後公告。 ☆ 獎 學金結果公告： 在校生:每年5月30日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 興大菁英獎學金 (NCHU Elite Scholarship) 為配合教育部「新南向培英專案」，吸引東南亞及南亞國家優秀大學講師來臺攻讀博士學位，培育新南向地區高等教育人才，並強化本校國際化發展，特訂定 《國立中興大學菁英獎學金申請要點》 。 申請資格 目前任職大學講師以上且獲所屬學校推薦申請攻讀本校博士班者，已得本校教授同意指導尤佳。申請者所屬或任職校之國籍限 新南向政策18國 以及非洲國家等。 *註: 須具有 講師證明 與 任教學校校長推薦函 。 申請就讀本校 全英語授課學程 之學生，經推薦後，將有機會獲得教育部「培英獎學金」(名額有限)。 申請方式 請於線上 入學申請 中點選「是否申請菁英獎學金」一欄 ※必須上傳由任教學校所開立 講師證明 ※第一位推薦人(線上推薦函)須為申請者目前任教學校之校長。 獎學金類別 教育部「培英獎學金」-每學年度 秋季班 。 (限全英語授課學程) 興大「菁英獎學金」-每學年度春季班、秋季班。 (不限系所) 獎學金額 每月新台幣25,000元。 (獎學金包含學雜費部分減免，需繳交臺灣一般生學雜費) 受獎名額 每學年至多5名。 受獎期間 入學首3年。(續領最低標準: 前一學年度平均成績需達80分) ※ 受獎生請於每學期開學前完成 註冊 、並使用獎學金線上申請系統 申請續領 ，需上傳 「上學期成績單之影本」、「效期內ARC」及「註冊繳費證明」 ，以確認續領。 研究生無修習任何課程，正在撰寫論文者，請於線上申請時填寫推薦人，送出申請後，系統會自動寄發推薦函邀請信給推薦人，需提醒推薦人協助完成推薦函。 續領申請： 系統連結 系統使用說明： 檔案連結 其他事項 除上述項目外，其申請及審查程序、發放方式、獎助原則、委員會組成等未盡事宜，比照 「 國立中興大學外國學位生獎學金實施辦法 」 辦理。 國立中興大學外國學生 TA 教學獎助金 提供單位：國立中興大學 ◆獎助細節： 申請資格：本校外國博、碩士在學學生。 詳細內容：擔任教師教學助理 並完成TA知能研習工作坊 ，表現優異者將於獲獎生註冊後，每月發放新臺幣五千元獎助學金，一學期總額兩萬元，學期結束後將頒發服務證明書。 獲獎期限：春季班-3~6月；秋季班9~12月 (4個月)。 ◆ 申請流程 ： 115-1學期 申請時間： 2026.07.21- 2026.07.27 (已結束) 申請系統：僅外生可申請，請改至 英文網頁申請 ► FAQ ► 如果您是授課教師： 我想要TA，但沒有人選：請於 即日起至7月17日填寫TA需求調查表單 (已截止)，描述您要找TA協助的課程資訊、對TA的條件要求 (如科系、語言能力、人格特質等) ，國際處會將您的課程資訊及條件轉達給學生，若有學生想擔任您的TA，由您進行面試或後續接洽，確認人選後再請學生於 7/21-7/27 期間至國際處官網線上系統申請 我已經有想要的TA人選：若您已有屬意人選，您不必填表單，直接請您選定的TA人選於 7/21-7/27 期間至國際處官網線上系統申請，☆授課教師需於 8/3-8/6 期間到申請系統上確認 TA初選 。 ► 申請簡章-教師 (中文版) ►Click here to download the brochure (for professor) ► 如果您是外籍學生： ☆ 學生必須先跟授課老師達成協議擔任課程TA →請於申請期間至系統完成申請 (7/21-7/27) →國際處發信請授課教師確認 (8/3-8/6) →國際處審核資格 →公布結果 →參加 TA知能研習 ☆所有獲獎者必須參加由國際事務處舉辦的TA知能研習工作坊，時間將另行透過電子郵件通知獲獎者。 ► Click here to download the brochure (for student) ► \u0016Click here to download the application guideline (for student) ★TA候選名單: LINK (9/21 公告更新) ※由於目前人工加退選作業尚未結束， 目前選課人數低於15人之課程（以螢光標記） ，需待 9/29 與課務組確認最終開課結果後，再公告正式獲獎名單 。 ★TA獲獎名單: LINK (9/29 公告更新) Top 外籍學生華語文獎學金 更多資訊請按 這邊",
+          "full_text": "▶ 興大外國學生獎學金 | ▶ 興大菁英獎學金 | ▶ 外國學生 TA 教學獎助金 | ▶ 外籍學生華語文獎學金 獎學金種類 國立中興大學外國學生獎學金 提供單位：國立中興大學 獎助金額 本校外國學生獎學金分為1.學雜費減免及2.每月獎助金兩項： 1. 學雜費減免： 分為 部分減免(同本校一般生收費標準)及全額減免 ，但不含保險、住宿及電腦使用等相關費用。 2. 每月獎助金： 六千元或八千元。(獎助金名額有限) 上述第一及第二項目，申請者可分別或同時獲得；獎學金須每年申請，逐年審查。 詳細內容請查閱(113學年度申請開始適用)： 國立中興大學外國學位生獎學金實施辦法 新生申請 ☆ 申請時間 ： 依本校外國學生申請入學時間辦理 2026秋季班：1月15日~3月20日 2027春季班：8月15日~9月30日 ☆ 申請資格 ： 凡依本校外國學生申請入學方式申請者皆可申請。 ☆ 獲獎期限 ： 秋季班：9月至次年7月 春季班：2月至7月 ☆ 申請說明 ： 請於線上入學申請中點選「是否申請興大獎學金」一欄 ☆ 獎 學金結果公告： 秋季班新生：每年5月30日左右 春季班新生：12月16日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 碩士及博士： 前二學期平均成績達80分以上，但入學未滿一學年者 ，以前一學期成績計。 *春季班新生入學未滿一學期者，以其他有利審查文件審查。 ☆ 獲獎期限： 當年度8月至次年7月(每年皆須重新申請下一學年度的獎學金) 最長獲獎年限：大學部四年(獸醫系五年)、碩士班兩年、博士班四年(逕讀博班五年)。 *為保障 113 學年前入學在校生權益，在校生仍可適用舊規則：受獎年限不限。 ☆ 申請資 料： (一)獎學金申請表 (二)在校歷年官方學業成績單 (三)推薦信須由申請者的指導教授、授課老師或系主任填寫。（請在系統上填入教授的電子郵件地址；提交申請後，系統會自動將推薦信寄送給您的教授，請務必提醒您的教授完成推薦信。） (四)其他有利審查之證明文件(可依自身情況上傳研究成果或研究計畫、活動與培訓參與證明、學術或專業證照、語言能力證明（如華語學習紀錄）及志工或社會服務相關文件等補充資料，以強化申請內容並提升審查排序；鼓勵提供任何能展現學習投入、研究潛力及整體申請條件之資料，以利審查作業進行。 ☆ 審核過程： 申請書、申請人成績單及推薦信繳齊後會送由各系所逕行審查排名，之後送往各學院評估獎學金排序後再提交給國立中興大學獎學金評審委員會。獎學金決審結論及會議紀錄會由校長批准後公告。 ☆ 獎 學金結果公告： 在校生:每年5月30日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 興大菁英獎學金 (NCHU Elite Scholarship) 為配合教育部「新南向培英專案」，吸引東南亞及南亞國家優秀大學講師來臺攻讀博士學位，培育新南向地區高等教育人才，並強化本校國際化發展，特訂定 《國立中興大學菁英獎學金申請要點》 。 申請資格 目前任職大學講師以上且獲所屬學校推薦申請攻讀本校博士班者，已得本校教授同意指導尤佳。申請者所屬或任職校之國籍限 新南向政策18國 以及非洲國家等。 *註: 須具有 講師證明 與 任教學校校長推薦函 。 申請就讀本校 全英語授課學程 之學生，經推薦後，將有機會獲得教育部「培英獎學金」(名額有限)。 申請方式 請於線上 入學申請 中點選「是否申請菁英獎學金」一欄 ※必須上傳由任教學校所開立 講師證明 ※第一位推薦人(線上推薦函)須為申請者目前任教學校之校長。 獎學金類別 教育部「培英獎學金」-每學年度 秋季班 。 (限全英語授課學程) 興大「菁英獎學金」-每學年度春季班、秋季班。 (不限系所) 獎學金額 每月新台幣25,000元。 (獎學金包含學雜費部分減免，需繳交臺灣一般生學雜費) 受獎名額 每學年至多5名。 受獎期間 入學首3年。(續領最低標準: 前一學年度平均成績需達80分) ※ 受獎生請於每學期開學前完成 註冊 、並使用獎學金線上申請系統 申請續領 ，需上傳 「上學期成績單之影本」、「效期內ARC」及「註冊繳費證明」 ，以確認續領。 研究生無修習任何課程，正在撰寫論文者，請於線上申請時填寫推薦人，送出申請後，系統會自動寄發推薦函邀請信給推薦人，需提醒推薦人協助完成推薦函。 續領申請： 系統連結 系統使用說明： 檔案連結 其他事項 除上述項目外，其申請及審查程序、發放方式、獎助原則、委員會組成等未盡事宜，比照 「 國立中興大學外國學位生獎學金實施辦法 」 辦理。 國立中興大學外國學生 TA 教學獎助金 提供單位：國立中興大學 ◆獎助細節： 申請資格：本校外國博、碩士在學學生。 詳細內容：擔任教師教學助理 並完成TA知能研習工作坊 ，表現優異者將於獲獎生註冊後，每月發放新臺幣五千元獎助學金，一學期總額兩萬元，學期結束後將頒發服務證明書。 獲獎期限：春季班-3~6月；秋季班9~12月 (4個月)。 ◆ 申請流程 ： 115-1學期 申請時間： 2026.07.21- 2026.07.27 (已結束) 申請系統：僅外生可申請，請改至 英文網頁申請 ► FAQ ► 如果您是授課教師： 我想要TA，但沒有人選：請於 即日起至7月17日填寫TA需求調查表單 (已截止)，描述您要找TA協助的課程資訊、對TA的條件要求 (如科系、語言能力、人格特質等) ，國際處會將您的課程資訊及條件轉達給學生，若有學生想擔任您的TA，由您進行面試或後續接洽，確認人選後再請學生於 7/21-7/27 期間至國際處官網線上系統申請 我已經有想要的TA人選：若您已有屬意人選，您不必填表單，直接請您選定的TA人選於 7/21-7/27 期間至國際處官網線上系統申請，☆授課教師需於 8/3-8/6 期間到申請系統上確認 TA初選 。 ► 申請簡章-教師 (中文版) ►Click here to download the brochure (for professor) ► 如果您是外籍學生： ☆ 學生必須先跟授課老師達成協議擔任課程TA →請於申請期間至系統完成申請 (7/21-7/27) →國際處發信請授課教師確認 (8/3-8/6) →國際處審核資格 →公布結果 →參加 TA知能研習 ☆所有獲獎者必須參加由國際事務處舉辦的TA知能研習工作坊，時間將另行透過電子郵件通知獲獎者。 ► Click here to download the brochure (for student) ► \u0016Click here to download the application guideline (for student) ★TA候選名單: LINK (9/21 公告更新) ※由於目前人工加退選作業尚未結束， 目前選課人數低於15人之課程（以螢光標記） ，需待 9/29 與課務組確認最終開課結果後，再公告正式獲獎名單 。 ★TA獲獎名單: LINK (9/29 公告更新) Top 外籍學生華語文獎學金 更多資訊請按 這邊\n獎學金 詳細內容 點擊數: 31316 興大學位生獎學金 ▶ 興大外國學生獎學金 | ▶ 興大菁英獎學金 | ▶ 外國學生 TA 教學獎助金 | ▶ 外籍學生華語文獎學金 獎學金種類 國立中興大學外國學生獎學金 提供單位：國立中興大學 獎助金額 本校外國學生獎學金分為1.學雜費減免及2.每月獎助金兩項： 1. 學雜費減免： 分為 部分減免(同本校一般生收費標準)及全額減免 ，但不含保險、住宿及電腦使用等相關費用。 2. 每月獎助金： 六千元或八千元。(獎助金名額有限) 上述第一及第二項目，申請者可分別或同時獲得；獎學金須每年申請，逐年審查。 詳細內容請查閱(113學年度申請開始適用)： 國立中興大學外國學位生獎學金實施辦法 新生申請 ☆ 申請時間 ： 依本校外國學生申請入學時間辦理 2026秋季班：1月15日~3月20日 2027春季班：8月15日~9月30日 ☆ 申請資格 ： 凡依本校外國學生申請入學方式申請者皆可申請。 ☆ 獲獎期限 ： 秋季班：9月至次年7月 春季班：2月至7月 ☆ 申請說明 ： 請於線上入學申請中點選「是否申請興大獎學金」一欄 ☆ 獎 學金結果公告： 秋季班新生：每年5月30日左右 春季班新生：12月16日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 碩士及博士： 前二學期平均成績達80分以上，但入學未滿一學年者 ，以前一學期成績計。 *春季班新生入學未滿一學期者，以其他有利審查文件審查。 ☆ 獲獎期限： 當年度8月至次年7月(每年皆須重新申請下一學年度的獎學金) 最長獲獎年限：大學部四年(獸醫系五年)、碩士班兩年、博士班四年(逕讀博班五年)。 *為保障 113 學年前入學在校生權益，在校生仍可適用舊規則：受獎年限不限。 ☆ 申請資 料： (一)獎學金申請表 (二)在校歷年官方學業成績單 (三)推薦信須由申請者的指導教授、授課老師或系主任填寫。（請在系統上填入教授的電子郵件地址；提交申請後，系統會自動將推薦信寄送給您的教授，請務必提醒您的教授完成推薦信。） (四)其他有利審查之證明文件(可依自身情況上傳研究成果或研究計畫、活動與培訓參與證明、學術或專業證照、語言能力證明（如華語學習紀錄）及志工或社會服務相關文件等補充資料，以強化申請內容並提升審查排序；鼓勵提供任何能展現學習投入、研究潛力及整體申請條件之資料，以利審查作業進行。 ☆ 審核過程： 申請書、申請人成績單及推薦信繳齊後會送由各系所逕行審查排名，之後送往各學院評估獎學金排序後再提交給國立中興大學獎學金評審委員會。獎學金決審結論及會議紀錄會由校長批准後公告。 ☆ 獎 學金結果公告： 在校生:每年5月30日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 興大菁英獎學金 (NCHU Elite Scholarship) 為配合教育部「新南向培英專案」，吸引東南亞及南亞國家優秀大學講師來臺攻讀博士學位，培育新南向地區高等教育人才，並強化本校國際化發展，特訂定 《國立中興大學菁英獎學金申請要點》 。 申請資格 目前任職大學講師以上且獲所屬學校推薦申請攻讀本校博士班者，已得本校教授同意指導尤佳。申請者所屬或任職校之國籍限 新南向政策18國 以及非洲國家等。 *註: 須具有 講師證明 與 任教學校校長推薦函 。 申請就讀本校 全英語授課學程 之學生，經推薦後，將有機會獲得教育部「培英獎學金」(名額有限)。 申請方式 請於線上 入學申請 中點選「是否申請菁英獎學金」一欄 ※必須上傳由任教學校所開立 講師證明 ※第一位推薦人(線上推薦函)須為申請者目前任教學校之校長。 獎學金類別 教育部「培英獎學金」-每學年度 秋季班 。 (限全英語授課學程) 興大「菁英獎學金」-每學年度春季班、秋季班。 (不限系所) 獎學金額 每月新台幣25,000元。 (獎學金包含學雜費部分減免，需繳交臺灣一般生學雜費) 受獎名額 每學年至多5名。 受獎期間 入學首3年。(續領最低標準: 前一學年度平均成績需達80分) ※ 受獎生請於每學期開學前完成 註冊 、並使用獎學金線上申請系統 申請續領 ，需上傳 「上學期成績單之影本」、「效期內ARC」及「註冊繳費證明」 ，以確認續領。 研究生無修習任何課程，正在撰寫論文者，請於線上申請時填寫推薦人，送出申請後，系統會自動寄發推薦函邀請信給推薦人，需提醒推薦人協助完成推薦函。 續領申請： 系統連結 系統使用說明： 檔案連結 其他事項 除上述項目外，其申請及審查程序、發放方式、獎助原則、委員會組成等未盡事宜，比照 「 國立中興大學外國學位生獎學金實施辦法 」 辦理。 國立中興大學外國學生 TA 教學獎助金 提供單位：國立中興大學 ◆獎助細節： 申請資格：本校外國博、碩士在學學生。 詳細內容：擔任教師教學助理 並完成TA知能研習工作坊 ，表現優異者將於獲獎生註冊後，每月發放新臺幣五千元獎助學金，一學期總額兩萬元，學期結束後將頒發服務證明書。 獲獎期限：春季班-3~6月；秋季班9~12月 (4個月)。 ◆ 申請流程 ： 115-1學期 申請時間： 2026.07.21- 2026.07.27 (已結束) 申請系統：僅外生可申請，請改至 英文網頁申請 ► FAQ ► 如果您是授課教師： 我想要TA，但沒有人選：請於 即日起至7月17日填寫TA需求調查表單 (已截止)，描述您要找TA協助的課程資訊、對TA的條件要求 (如科系、語言能力、人格特質等) ，國際處會將您的課程資訊及條件轉達給學生，若有學生想擔任您的TA，由您進行面試或後續接洽，確認人選後再請學生於 7/21-7/27 期間至國際處官網線上系統申請 我已經有想要的TA人選：若您已有屬意人選，您不必填表單，直接請您選定的TA人選於 7/21-7/27 期間至國際處官網線上系統申請，☆授課教師需於 8/3-8/6 期間到申請系統上確認 TA初選 。 ► 申請簡章-教師 (中文版) ►Click here to download the brochure (for professor) ► 如果您是外籍學生： ☆ 學生必須先跟授課老師達成協議擔任課程TA →請於申請期間至系統完成申請 (7/21-7/27) →國際處發信請授課教師確認 (8/3-8/6) →國際處審核資格 →公布結果 →參加 TA知能研習 ☆所有獲獎者必須參加由國際事務處舉辦的TA知能研習工作坊，時間將另行透過電子郵件通知獲獎者。 ► Click here to download the brochure (for student) ► \u0016Click here to download the application guideline (for student) ★TA候選名單: LINK (9/21 公告更新) ※由於目前人工加退選作業尚未結束， 目前選課人數低於15人之課程（以螢光標記） ，需待 9/29 與課務組確認最終開課結果後，再公告正式獲獎名單 。 ★TA獲獎名單: LINK (9/29 公告更新) Top 外籍學生華語文獎學金 更多資訊請按 這邊 Top 隱私聲明 | 資訊安全 | 網站導覽 | 智財宣導 | 聯絡我們 |\n興大學位生獎學金 ▶ 興大外國學生獎學金 | ▶ 興大菁英獎學金 | ▶ 外國學生 TA 教學獎助金 | ▶ 外籍學生華語文獎學金 獎學金種類 國立中興大學外國學生獎學金 提供單位：國立中興大學 獎助金額 本校外國學生獎學金分為1.學雜費減免及2.每月獎助金兩項： 1. 學雜費減免： 分為 部分減免(同本校一般生收費標準)及全額減免 ，但不含保險、住宿及電腦使用等相關費用。 2. 每月獎助金： 六千元或八千元。(獎助金名額有限) 上述第一及第二項目，申請者可分別或同時獲得；獎學金須每年申請，逐年審查。 詳細內容請查閱(113學年度申請開始適用)： 國立中興大學外國學位生獎學金實施辦法 新生申請 ☆ 申請時間 ： 依本校外國學生申請入學時間辦理 2026秋季班：1月15日~3月20日 2027春季班：8月15日~9月30日 ☆ 申請資格 ： 凡依本校外國學生申請入學方式申請者皆可申請。 ☆ 獲獎期限 ： 秋季班：9月至次年7月 春季班：2月至7月 ☆ 申請說明 ： 請於線上入學申請中點選「是否申請興大獎學金」一欄 ☆ 獎 學金結果公告： 秋季班新生：每年5月30日左右 春季班新生：12月16日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 碩士及博士： 前二學期平均成績達80分以上，但入學未滿一學年者 ，以前一學期成績計。 *春季班新生入學未滿一學期者，以其他有利審查文件審查。 ☆ 獲獎期限： 當年度8月至次年7月(每年皆須重新申請下一學年度的獎學金) 最長獲獎年限：大學部四年(獸醫系五年)、碩士班兩年、博士班四年(逕讀博班五年)。 *為保障 113 學年前入學在校生權益，在校生仍可適用舊規則：受獎年限不限。 ☆ 申請資 料： (一)獎學金申請表 (二)在校歷年官方學業成績單 (三)推薦信須由申請者的指導教授、授課老師或系主任填寫。（請在系統上填入教授的電子郵件地址；提交申請後，系統會自動將推薦信寄送給您的教授，請務必提醒您的教授完成推薦信。） (四)其他有利審查之證明文件(可依自身情況上傳研究成果或研究計畫、活動與培訓參與證明、學術或專業證照、語言能力證明（如華語學習紀錄）及志工或社會服務相關文件等補充資料，以強化申請內容並提升審查排序；鼓勵提供任何能展現學習投入、研究潛力及整體申請條件之資料，以利審查作業進行。 ☆ 審核過程： 申請書、申請人成績單及推薦信繳齊後會送由各系所逕行審查排名，之後送往各學院評估獎學金排序後再提交給國立中興大學獎學金評審委員會。獎學金決審結論及會議紀錄會由校長批准後公告。 ☆ 獎 學金結果公告： 在校生:每年5月30日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 興大菁英獎學金 (NCHU Elite Scholarship) 為配合教育部「新南向培英專案」，吸引東南亞及南亞國家優秀大學講師來臺攻讀博士學位，培育新南向地區高等教育人才，並強化本校國際化發展，特訂定 《國立中興大學菁英獎學金申請要點》 。 申請資格 目前任職大學講師以上且獲所屬學校推薦申請攻讀本校博士班者，已得本校教授同意指導尤佳。申請者所屬或任職校之國籍限 新南向政策18國 以及非洲國家等。 *註: 須具有 講師證明 與 任教學校校長推薦函 。 申請就讀本校 全英語授課學程 之學生，經推薦後，將有機會獲得教育部「培英獎學金」(名額有限)。 申請方式 請於線上 入學申請 中點選「是否申請菁英獎學金」一欄 ※必須上傳由任教學校所開立 講師證明 ※第一位推薦人(線上推薦函)須為申請者目前任教學校之校長。 獎學金類別 教育部「培英獎學金」-每學年度 秋季班 。 (限全英語授課學程) 興大「菁英獎學金」-每學年度春季班、秋季班。 (不限系所) 獎學金額 每月新台幣25,000元。 (獎學金包含學雜費部分減免，需繳交臺灣一般生學雜費) 受獎名額 每學年至多5名。 受獎期間 入學首3年。(續領最低標準: 前一學年度平均成績需達80分) ※ 受獎生請於每學期開學前完成 註冊 、並使用獎學金線上申請系統 申請續領 ，需上傳 「上學期成績單之影本」、「效期內ARC」及「註冊繳費證明」 ，以確認續領。 研究生無修習任何課程，正在撰寫論文者，請於線上申請時填寫推薦人，送出申請後，系統會自動寄發推薦函邀請信給推薦人，需提醒推薦人協助完成推薦函。 續領申請： 系統連結 系統使用說明： 檔案連結 其他事項 除上述項目外，其申請及審查程序、發放方式、獎助原則、委員會組成等未盡事宜，比照 「 國立中興大學外國學位生獎學金實施辦法 」 辦理。 國立中興大學外國學生 TA 教學獎助金 提供單位：國立中興大學 ◆獎助細節： 申請資格：本校外國博、碩士在學學生。 詳細內容：擔任教師教學助理 並完成TA知能研習工作坊 ，表現優異者將於獲獎生註冊後，每月發放新臺幣五千元獎助學金，一學期總額兩萬元，學期結束後將頒發服務證明書。 獲獎期限：春季班-3~6月；秋季班9~12月 (4個月)。 ◆ 申請流程 ： 115-1學期 申請時間： 2026.07.21- 2026.07.27 (已結束) 申請系統：僅外生可申請，請改至 英文網頁申請 ► FAQ ► 如果您是授課教師： 我想要TA，但沒有人選：請於 即日起至7月17日填寫TA需求調查表單 (已截止)，描述您要找TA協助的課程資訊、對TA的條件要求 (如科系、語言能力、人格特質等) ，國際處會將您的課程資訊及條件轉達給學生，若有學生想擔任您的TA，由您進行面試或後續接洽，確認人選後再請學生於 7/21-7/27 期間至國際處官網線上系統申請 我已經有想要的TA人選：若您已有屬意人選，您不必填表單，直接請您選定的TA人選於 7/21-7/27 期間至國際處官網線上系統申請，☆授課教師需於 8/3-8/6 期間到申請系統上確認 TA初選 。 ► 申請簡章-教師 (中文版) ►Click here to download the brochure (for professor) ► 如果您是外籍學生： ☆ 學生必須先跟授課老師達成協議擔任課程TA →請於申請期間至系統完成申請 (7/21-7/27) →國際處發信請授課教師確認 (8/3-8/6) →國際處審核資格 →公布結果 →參加 TA知能研習 ☆所有獲獎者必須參加由國際事務處舉辦的TA知能研習工作坊，時間將另行透過電子郵件通知獲獎者。 ► Click here to download the brochure (for student) ► \u0016Click here to download the application guideline (for student) ★TA候選名單: LINK (9/21 公告更新) ※由於目前人工加退選作業尚未結束， 目前選課人數低於15人之課程（以螢光標記） ，需待 9/29 與課務組確認最終開課結果後，再公告正式獲獎名單 。 ★TA獲獎名單: LINK (9/29 公告更新) Top 外籍學生華語文獎學金 更多資訊請按 這邊",
           "summary": "(獎助金名額有限) 上述第一及第二項目，申請者可分別或同時獲得； 詳細內容請查閱(113學年度申請開始適用)： 國立中興大學外國學位生獎學金實施辦法 新生申請 ☆ 申請時間 ： 依本校外國學生申請入學時間辦理 2026秋季班：1月15日~3月20日 2027春季班：8月15日~9月30日 ☆ 申請資格 ： 凡依本校外國學生申請入學方式申請者皆可申請。 (遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 (遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 (遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。",
           "summary_type": "規則式重點摘錄（保留完整原文供核對）",
           "dates_found": [
@@ -2176,13 +2176,13 @@
             }
           ],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:15.354783+00:00",
+          "last_checked": "2026-12-20T10:48:17.893764+00:00",
           "list_text": "重要訊息 公告-國際學生 興大學位生獎學金 2026-12-17 公告-教職員 外籍人才來臺實習試辦專案 International Internship Pilot Program (IIPP)計畫說明 2026-12-17 【本處】外籍人才來臺實習試辦專案 International Internship Pilot Program (IIPP)計畫-學研機構推薦制徵件說明(校內徵件截止：2027/1/4） 2026-12-17 公告-本地學生 【本處】UMAP交換計畫-2027秋季班申請開始囉！ 2026-12-18 2027年臺德(NSTC-DAAD)青年暑期營計畫 （碩、博士生）線上申請至2027年1月15日止 2026-12-17",
           "linked_pages": [
             {
               "title": "興大外國學生獎學金",
               "url": "https://oia.nchu.edu.tw/index.php/zh/4-current-student-tw/4-1-international-degree-and-dual-degree-students-tw/4-1-2-current-students-tw/4-1-2-5-scholarship-tw#NCHU",
-              "full_text": "獎學金 詳細內容 點擊數: 31304 興大學位生獎學金 ▶ 興大外國學生獎學金 | ▶ 興大菁英獎學金 | ▶ 外國學生 TA 教學獎助金 | ▶ 外籍學生華語文獎學金 獎學金種類 國立中興大學外國學生獎學金 提供單位：國立中興大學 獎助金額 本校外國學生獎學金分為1.學雜費減免及2.每月獎助金兩項： 1. 學雜費減免： 分為 部分減免(同本校一般生收費標準)及全額減免 ，但不含保險、住宿及電腦使用等相關費用。 2. 每月獎助金： 六千元或八千元。(獎助金名額有限) 上述第一及第二項目，申請者可分別或同時獲得；獎學金須每年申請，逐年審查。 詳細內容請查閱(113學年度申請開始適用)： 國立中興大學外國學位生獎學金實施辦法 新生申請 ☆ 申請時間 ： 依本校外國學生申請入學時間辦理 2026秋季班：1月15日~3月20日 2027春季班：8月15日~9月30日 ☆ 申請資格 ： 凡依本校外國學生申請入學方式申請者皆可申請。 ☆ 獲獎期限 ： 秋季班：9月至次年7月 春季班：2月至7月 ☆ 申請說明 ： 請於線上入學申請中點選「是否申請興大獎學金」一欄 ☆ 獎 學金結果公告： 秋季班新生：每年5月30日左右 春季班新生：12月16日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 碩士及博士： 前二學期平均成績達80分以上，但入學未滿一學年者 ，以前一學期成績計。 *春季班新生入學未滿一學期者，以其他有利審查文件審查。 ☆ 獲獎期限： 當年度8月至次年7月(每年皆須重新申請下一學年度的獎學金) 最長獲獎年限：大學部四年(獸醫系五年)、碩士班兩年、博士班四年(逕讀博班五年)。 *為保障 113 學年前入學在校生權益，在校生仍可適用舊規則：受獎年限不限。 ☆ 申請資 料： (一)獎學金申請表 (二)在校歷年官方學業成績單 (三)推薦信須由申請者的指導教授、授課老師或系主任填寫。（請在系統上填入教授的電子郵件地址；提交申請後，系統會自動將推薦信寄送給您的教授，請務必提醒您的教授完成推薦信。） (四)其他有利審查之證明文件(可依自身情況上傳研究成果或研究計畫、活動與培訓參與證明、學術或專業證照、語言能力證明（如華語學習紀錄）及志工或社會服務相關文件等補充資料，以強化申請內容並提升審查排序；鼓勵提供任何能展現學習投入、研究潛力及整體申請條件之資料，以利審查作業進行。 ☆ 審核過程： 申請書、申請人成績單及推薦信繳齊後會送由各系所逕行審查排名，之後送往各學院評估獎學金排序後再提交給國立中興大學獎學金評審委員會。獎學金決審結論及會議紀錄會由校長批准後公告。 ☆ 獎 學金結果公告： 在校生:每年5月30日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 興大菁英獎學金 (NCHU Elite Scholarship) 為配合教育部「新南向培英專案」，吸引東南亞及南亞國家優秀大學講師來臺攻讀博士學位，培育新南向地區高等教育人才，並強化本校國際化發展，特訂定 《國立中興大學菁英獎學金申請要點》 。 申請資格 目前任職大學講師以上且獲所屬學校推薦申請攻讀本校博士班者，已得本校教授同意指導尤佳。申請者所屬或任職校之國籍限 新南向政策18國 以及非洲國家等。 *註: 須具有 講師證明 與 任教學校校長推薦函 。 申請就讀本校 全英語授課學程 之學生，經推薦後，將有機會獲得教育部「培英獎學金」(名額有限)。 申請方式 請於線上 入學申請 中點選「是否申請菁英獎學金」一欄 ※必須上傳由任教學校所開立 講師證明 ※第一位推薦人(線上推薦函)須為申請者目前任教學校之校長。 獎學金類別 教育部「培英獎學金」-每學年度 秋季班 。 (限全英語授課學程) 興大「菁英獎學金」-每學年度春季班、秋季班。 (不限系所) 獎學金額 每月新台幣25,000元。 (獎學金包含學雜費部分減免，需繳交臺灣一般生學雜費) 受獎名額 每學年至多5名。 受獎期間 入學首3年。(續領最低標準: 前一學年度平均成績需達80分) ※ 受獎生請於每學期開學前完成 註冊 、並使用獎學金線上申請系統 申請續領 ，需上傳 「上學期成績單之影本」、「效期內ARC」及「註冊繳費證明」 ，以確認續領。 研究生無修習任何課程，正在撰寫論文者，請於線上申請時填寫推薦人，送出申請後，系統會自動寄發推薦函邀請信給推薦人，需提醒推薦人協助完成推薦函。 續領申請： 系統連結 系統使用說明： 檔案連結 其他事項 除上述項目外，其申請及審查程序、發放方式、獎助原則、委員會組成等未盡事宜，比照 「 國立中興大學外國學位生獎學金實施辦法 」 辦理。 國立中興大學外國學生 TA 教學獎助金 提供單位：國立中興大學 ◆獎助細節： 申請資格：本校外國博、碩士在學學生。 詳細內容：擔任教師教學助理 並完成TA知能研習工作坊 ，表現優異者將於獲獎生註冊後，每月發放新臺幣五千元獎助學金，一學期總額兩萬元，學期結束後將頒發服務證明書。 獲獎期限：春季班-3~6月；秋季班9~12月 (4個月)。 ◆ 申請流程 ： 115-1學期 申請時間： 2026.07.21- 2026.07.27 (已結束) 申請系統：僅外生可申請，請改至 英文網頁申請 ► FAQ ► 如果您是授課教師： 我想要TA，但沒有人選：請於 即日起至7月17日填寫TA需求調查表單 (已截止)，描述您要找TA協助的課程資訊、對TA的條件要求 (如科系、語言能力、人格特質等) ，國際處會將您的課程資訊及條件轉達給學生，若有學生想擔任您的TA，由您進行面試或後續接洽，確認人選後再請學生於 7/21-7/27 期間至國際處官網線上系統申請 我已經有想要的TA人選：若您已有屬意人選，您不必填表單，直接請您選定的TA人選於 7/21-7/27 期間至國際處官網線上系統申請，☆授課教師需於 8/3-8/6 期間到申請系統上確認 TA初選 。 ► 申請簡章-教師 (中文版) ►Click here to download the brochure (for professor) ► 如果您是外籍學生： ☆ 學生必須先跟授課老師達成協議擔任課程TA →請於申請期間至系統完成申請 (7/21-7/27) →國際處發信請授課教師確認 (8/3-8/6) →國際處審核資格 →公布結果 →參加 TA知能研習 ☆所有獲獎者必須參加由國際事務處舉辦的TA知能研習工作坊，時間將另行透過電子郵件通知獲獎者。 ► Click here to download the brochure (for student) ► \u0016Click here to download the application guideline (for student) ★TA候選名單: LINK (9/21 公告更新) ※由於目前人工加退選作業尚未結束， 目前選課人數低於15人之課程（以螢光標記） ，需待 9/29 與課務組確認最終開課結果後，再公告正式獲獎名單 。 ★TA獲獎名單: LINK (9/29 公告更新) Top 外籍學生華語文獎學金 更多資訊請按 這邊 Top 隱私聲明 | 資訊安全 | 網站導覽 | 智財宣導 | 聯絡我們 |",
+              "full_text": "獎學金 詳細內容 點擊數: 31316 興大學位生獎學金 ▶ 興大外國學生獎學金 | ▶ 興大菁英獎學金 | ▶ 外國學生 TA 教學獎助金 | ▶ 外籍學生華語文獎學金 獎學金種類 國立中興大學外國學生獎學金 提供單位：國立中興大學 獎助金額 本校外國學生獎學金分為1.學雜費減免及2.每月獎助金兩項： 1. 學雜費減免： 分為 部分減免(同本校一般生收費標準)及全額減免 ，但不含保險、住宿及電腦使用等相關費用。 2. 每月獎助金： 六千元或八千元。(獎助金名額有限) 上述第一及第二項目，申請者可分別或同時獲得；獎學金須每年申請，逐年審查。 詳細內容請查閱(113學年度申請開始適用)： 國立中興大學外國學位生獎學金實施辦法 新生申請 ☆ 申請時間 ： 依本校外國學生申請入學時間辦理 2026秋季班：1月15日~3月20日 2027春季班：8月15日~9月30日 ☆ 申請資格 ： 凡依本校外國學生申請入學方式申請者皆可申請。 ☆ 獲獎期限 ： 秋季班：9月至次年7月 春季班：2月至7月 ☆ 申請說明 ： 請於線上入學申請中點選「是否申請興大獎學金」一欄 ☆ 獎 學金結果公告： 秋季班新生：每年5月30日左右 春季班新生：12月16日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 在校生申請 ☆ 申請時間 ： 2026年2月3日-3月6日 ☆申請系統說明 ： LINK (*申請前請先閱讀) ☆ 申請連結： ( 已結束) ☆ 申請資格 ： 學士： 前二學期平均成績達70分以上，但入學未滿一學年者 ，以前一學期成績計。 碩士及博士： 前二學期平均成績達80分以上，但入學未滿一學年者 ，以前一學期成績計。 *春季班新生入學未滿一學期者，以其他有利審查文件審查。 ☆ 獲獎期限： 當年度8月至次年7月(每年皆須重新申請下一學年度的獎學金) 最長獲獎年限：大學部四年(獸醫系五年)、碩士班兩年、博士班四年(逕讀博班五年)。 *為保障 113 學年前入學在校生權益，在校生仍可適用舊規則：受獎年限不限。 ☆ 申請資 料： (一)獎學金申請表 (二)在校歷年官方學業成績單 (三)推薦信須由申請者的指導教授、授課老師或系主任填寫。（請在系統上填入教授的電子郵件地址；提交申請後，系統會自動將推薦信寄送給您的教授，請務必提醒您的教授完成推薦信。） (四)其他有利審查之證明文件(可依自身情況上傳研究成果或研究計畫、活動與培訓參與證明、學術或專業證照、語言能力證明（如華語學習紀錄）及志工或社會服務相關文件等補充資料，以強化申請內容並提升審查排序；鼓勵提供任何能展現學習投入、研究潛力及整體申請條件之資料，以利審查作業進行。 ☆ 審核過程： 申請書、申請人成績單及推薦信繳齊後會送由各系所逕行審查排名，之後送往各學院評估獎學金排序後再提交給國立中興大學獎學金評審委員會。獎學金決審結論及會議紀錄會由校長批准後公告。 ☆ 獎 學金結果公告： 在校生:每年5月30日左右 結果將公布在申請系統，或發送至申請人的電子信箱。(遇假日延後) 興大菁英獎學金 (NCHU Elite Scholarship) 為配合教育部「新南向培英專案」，吸引東南亞及南亞國家優秀大學講師來臺攻讀博士學位，培育新南向地區高等教育人才，並強化本校國際化發展，特訂定 《國立中興大學菁英獎學金申請要點》 。 申請資格 目前任職大學講師以上且獲所屬學校推薦申請攻讀本校博士班者，已得本校教授同意指導尤佳。申請者所屬或任職校之國籍限 新南向政策18國 以及非洲國家等。 *註: 須具有 講師證明 與 任教學校校長推薦函 。 申請就讀本校 全英語授課學程 之學生，經推薦後，將有機會獲得教育部「培英獎學金」(名額有限)。 申請方式 請於線上 入學申請 中點選「是否申請菁英獎學金」一欄 ※必須上傳由任教學校所開立 講師證明 ※第一位推薦人(線上推薦函)須為申請者目前任教學校之校長。 獎學金類別 教育部「培英獎學金」-每學年度 秋季班 。 (限全英語授課學程) 興大「菁英獎學金」-每學年度春季班、秋季班。 (不限系所) 獎學金額 每月新台幣25,000元。 (獎學金包含學雜費部分減免，需繳交臺灣一般生學雜費) 受獎名額 每學年至多5名。 受獎期間 入學首3年。(續領最低標準: 前一學年度平均成績需達80分) ※ 受獎生請於每學期開學前完成 註冊 、並使用獎學金線上申請系統 申請續領 ，需上傳 「上學期成績單之影本」、「效期內ARC」及「註冊繳費證明」 ，以確認續領。 研究生無修習任何課程，正在撰寫論文者，請於線上申請時填寫推薦人，送出申請後，系統會自動寄發推薦函邀請信給推薦人，需提醒推薦人協助完成推薦函。 續領申請： 系統連結 系統使用說明： 檔案連結 其他事項 除上述項目外，其申請及審查程序、發放方式、獎助原則、委員會組成等未盡事宜，比照 「 國立中興大學外國學位生獎學金實施辦法 」 辦理。 國立中興大學外國學生 TA 教學獎助金 提供單位：國立中興大學 ◆獎助細節： 申請資格：本校外國博、碩士在學學生。 詳細內容：擔任教師教學助理 並完成TA知能研習工作坊 ，表現優異者將於獲獎生註冊後，每月發放新臺幣五千元獎助學金，一學期總額兩萬元，學期結束後將頒發服務證明書。 獲獎期限：春季班-3~6月；秋季班9~12月 (4個月)。 ◆ 申請流程 ： 115-1學期 申請時間： 2026.07.21- 2026.07.27 (已結束) 申請系統：僅外生可申請，請改至 英文網頁申請 ► FAQ ► 如果您是授課教師： 我想要TA，但沒有人選：請於 即日起至7月17日填寫TA需求調查表單 (已截止)，描述您要找TA協助的課程資訊、對TA的條件要求 (如科系、語言能力、人格特質等) ，國際處會將您的課程資訊及條件轉達給學生，若有學生想擔任您的TA，由您進行面試或後續接洽，確認人選後再請學生於 7/21-7/27 期間至國際處官網線上系統申請 我已經有想要的TA人選：若您已有屬意人選，您不必填表單，直接請您選定的TA人選於 7/21-7/27 期間至國際處官網線上系統申請，☆授課教師需於 8/3-8/6 期間到申請系統上確認 TA初選 。 ► 申請簡章-教師 (中文版) ►Click here to download the brochure (for professor) ► 如果您是外籍學生： ☆ 學生必須先跟授課老師達成協議擔任課程TA →請於申請期間至系統完成申請 (7/21-7/27) →國際處發信請授課教師確認 (8/3-8/6) →國際處審核資格 →公布結果 →參加 TA知能研習 ☆所有獲獎者必須參加由國際事務處舉辦的TA知能研習工作坊，時間將另行透過電子郵件通知獲獎者。 ► Click here to download the brochure (for student) ► \u0016Click here to download the application guideline (for student) ★TA候選名單: LINK (9/21 公告更新) ※由於目前人工加退選作業尚未結束， 目前選課人數低於15人之課程（以螢光標記） ，需待 9/29 與課務組確認最終開課結果後，再公告正式獲獎名單 。 ★TA獲獎名單: LINK (9/29 公告更新) Top 外籍學生華語文獎學金 更多資訊請按 這邊 Top 隱私聲明 | 資訊安全 | 網站導覽 | 智財宣導 | 聯絡我們 |",
               "dates_found": [
                 "2026-02-03",
                 "2026-07-21",
@@ -2251,7 +2251,7 @@
           ],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:15.355326+00:00",
+          "last_checked": "2026-12-20T10:48:17.894289+00:00",
           "list_text": "最新消息 其他 【本處】泱 Ripple | 2027 興大國際星空電影節 🎥 2026-11-26 【本處】本校國際志工社榮獲115年青年海外和平志工績優團隊優等 2026-11-25 國際學生 【本處】Career Compass｜生涯探索工作坊 2026-11-26 本地學生 【本處】116學年度第一學期秋季班 赴外交換學生榜單公告及注意事項 2026-12-08 轉知 【轉知】教育部青年發展署「116年Young飛全球行動計畫」徵件開始 2026-12-16 【轉知】國立臺灣師範大學教育學系與加利福尼亞大學洛杉磯分校(UCLA)合作辦理2027年研究生暑期赴外進修課程 2026-12-01 【轉知】青年百億海外圓夢基金計畫：東京流音逐夢啟航計畫 2026-11-27 【轉知】臺中市政府地方稅務局「使用牌照稅」中文版宣導文宣 2026-11-24",
           "linked_pages": [
             {
@@ -2269,7 +2269,7 @@
     {
       "source": "宿舍公告",
       "status": "ok",
-      "checked_at": "2026-12-20T04:56:19.757619+00:00",
+      "checked_at": "2026-12-20T10:48:22.221289+00:00",
       "count": 50,
       "records": [
         {
@@ -2284,7 +2284,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757575+00:00",
+          "last_checked": "2026-12-20T10:48:23.403170+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -2301,7 +2301,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757610+00:00",
+          "last_checked": "2026-12-20T10:48:23.403205+00:00",
           "linked_pages": [],
           "attachment_texts": [],
           "detail_fetch_status": "ok"
@@ -2310,8 +2310,8 @@
           "source": "宿舍公告",
           "title": "ENGLISH",
           "url": "https://www.osa.nchu.edu.tw/osa/en/dorm",
-          "full_text": "Office of Student Affairs Student Housing Service Division Home Application for bed space for freshmen and Check-in precautions、Parking discount method News Loading... TOP\n115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5441",
-          "summary": "Office of Student Affairs Student Housing Service Division Home Application for bed space for freshmen and Check-in precautions、Parking discount method News Loading... TOP 115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5441",
+          "full_text": "Office of Student Affairs Student Housing Service Division Home Application for bed space for freshmen and Check-in precautions、Parking discount method News Loading... TOP\n115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5443",
+          "summary": "Office of Student Affairs Student Housing Service Division Home Application for bed space for freshmen and Check-in precautions、Parking discount method News Loading... TOP 115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5443",
           "summary_type": "規則式重點摘錄（保留完整原文供核對）",
           "dates_found": [
             "2026-07-30"
@@ -2329,12 +2329,12 @@
             }
           ],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757627+00:00",
+          "last_checked": "2026-12-20T10:48:23.403222+00:00",
           "linked_pages": [
             {
               "title": "Application for bed space for freshmen and Check-in precautions、Parking discount method",
               "url": "https://www.osa.nchu.edu.tw/osa/dorm/sys/modules/tadnews/index.php?nsn=2029",
-              "full_text": "115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5441",
+              "full_text": "115學年度大一新生床位申請、入住注意事項、停車折抵方式Application for bed space for freshmen and Check-in precautions、Parking discount method 公告 T000520 Dorm 2026-07-30 5443",
               "dates_found": [
                 "2026-07-30"
               ]
@@ -2355,7 +2355,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757646+00:00",
+          "last_checked": "2026-12-20T10:48:23.403250+00:00",
           "linked_pages": [
             {
               "title": "租屋資訊(學安室)",
@@ -2379,7 +2379,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757663+00:00",
+          "last_checked": "2026-12-20T10:48:23.403267+00:00",
           "linked_pages": [
             {
               "title": "租屋資訊(學安室)",
@@ -2403,7 +2403,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757683+00:00"
+          "last_checked": "2026-12-20T10:48:23.403288+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2417,7 +2417,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757700+00:00"
+          "last_checked": "2026-12-20T10:48:23.403305+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2431,7 +2431,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757717+00:00"
+          "last_checked": "2026-12-20T10:48:23.403323+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2445,7 +2445,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757735+00:00"
+          "last_checked": "2026-12-20T10:48:23.403341+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2459,7 +2459,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757753+00:00"
+          "last_checked": "2026-12-20T10:48:23.403360+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2473,7 +2473,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757768+00:00"
+          "last_checked": "2026-12-20T10:48:23.403376+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2487,7 +2487,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757785+00:00"
+          "last_checked": "2026-12-20T10:48:23.403393+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2501,7 +2501,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757800+00:00"
+          "last_checked": "2026-12-20T10:48:23.403410+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2515,7 +2515,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757815+00:00"
+          "last_checked": "2026-12-20T10:48:23.403426+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2529,7 +2529,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757832+00:00"
+          "last_checked": "2026-12-20T10:48:23.403443+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2543,7 +2543,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757849+00:00"
+          "last_checked": "2026-12-20T10:48:23.403461+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2557,7 +2557,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757866+00:00"
+          "last_checked": "2026-12-20T10:48:23.403478+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2571,7 +2571,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757885+00:00"
+          "last_checked": "2026-12-20T10:48:23.403498+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2585,7 +2585,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757903+00:00"
+          "last_checked": "2026-12-20T10:48:23.403517+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2599,7 +2599,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757917+00:00"
+          "last_checked": "2026-12-20T10:48:23.403532+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2613,7 +2613,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757934+00:00"
+          "last_checked": "2026-12-20T10:48:23.403549+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2627,7 +2627,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757951+00:00"
+          "last_checked": "2026-12-20T10:48:23.403567+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2641,7 +2641,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757968+00:00"
+          "last_checked": "2026-12-20T10:48:23.403585+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2655,7 +2655,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.757986+00:00"
+          "last_checked": "2026-12-20T10:48:23.403604+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2669,7 +2669,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758002+00:00"
+          "last_checked": "2026-12-20T10:48:23.403620+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2683,7 +2683,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758027+00:00"
+          "last_checked": "2026-12-20T10:48:23.403638+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2697,7 +2697,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758043+00:00"
+          "last_checked": "2026-12-20T10:48:23.403655+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2711,7 +2711,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758060+00:00"
+          "last_checked": "2026-12-20T10:48:23.403671+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2725,7 +2725,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758076+00:00"
+          "last_checked": "2026-12-20T10:48:23.403688+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2739,7 +2739,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758093+00:00"
+          "last_checked": "2026-12-20T10:48:23.403704+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2753,7 +2753,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758108+00:00"
+          "last_checked": "2026-12-20T10:48:23.403721+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2767,7 +2767,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758124+00:00"
+          "last_checked": "2026-12-20T10:48:23.403737+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2781,7 +2781,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758141+00:00"
+          "last_checked": "2026-12-20T10:48:23.403754+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2795,7 +2795,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758156+00:00"
+          "last_checked": "2026-12-20T10:48:23.403770+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2809,7 +2809,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758173+00:00"
+          "last_checked": "2026-12-20T10:48:23.403788+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2823,7 +2823,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758190+00:00"
+          "last_checked": "2026-12-20T10:48:23.403805+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2837,7 +2837,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758206+00:00"
+          "last_checked": "2026-12-20T10:48:23.403820+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2851,7 +2851,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758232+00:00"
+          "last_checked": "2026-12-20T10:48:23.403847+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2865,7 +2865,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758254+00:00"
+          "last_checked": "2026-12-20T10:48:23.403869+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2879,7 +2879,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758268+00:00"
+          "last_checked": "2026-12-20T10:48:23.403883+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2893,7 +2893,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758284+00:00"
+          "last_checked": "2026-12-20T10:48:23.403901+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2907,7 +2907,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758300+00:00"
+          "last_checked": "2026-12-20T10:48:23.403918+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2921,7 +2921,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758316+00:00"
+          "last_checked": "2026-12-20T10:48:23.403934+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2935,7 +2935,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758331+00:00"
+          "last_checked": "2026-12-20T10:48:23.403950+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2949,7 +2949,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758346+00:00"
+          "last_checked": "2026-12-20T10:48:23.403966+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2963,7 +2963,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758363+00:00"
+          "last_checked": "2026-12-20T10:48:23.403984+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2977,7 +2977,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758378+00:00"
+          "last_checked": "2026-12-20T10:48:23.403999+00:00"
         },
         {
           "source": "宿舍公告",
@@ -2993,7 +2993,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758393+00:00"
+          "last_checked": "2026-12-20T10:48:23.404016+00:00"
         },
         {
           "source": "宿舍公告",
@@ -3007,7 +3007,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758411+00:00"
+          "last_checked": "2026-12-20T10:48:23.404035+00:00"
         },
         {
           "source": "宿舍公告",
@@ -3021,14 +3021,14 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:20.758426+00:00"
+          "last_checked": "2026-12-20T10:48:23.404051+00:00"
         }
       ]
     },
     {
       "source": "電機系公告",
       "status": "ok",
-      "checked_at": "2026-12-20T04:56:22.925155+00:00",
+      "checked_at": "2026-12-20T10:48:25.468234+00:00",
       "count": 21,
       "records": [
         {
@@ -3043,7 +3043,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.003853+00:00",
+          "last_checked": "2026-12-20T10:48:26.871864+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -3075,7 +3075,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.003908+00:00",
+          "last_checked": "2026-12-20T10:48:26.871916+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -3105,7 +3105,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.003929+00:00",
+          "last_checked": "2026-12-20T10:48:26.871937+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -3135,7 +3135,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.003951+00:00",
+          "last_checked": "2026-12-20T10:48:26.871959+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -3167,7 +3167,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.003971+00:00",
+          "last_checked": "2026-12-20T10:48:26.871978+00:00",
           "linked_pages": [
             {
               "title": "獎學金",
@@ -3197,7 +3197,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.003988+00:00"
+          "last_checked": "2026-12-20T10:48:26.871995+00:00"
         },
         {
           "source": "電機系公告",
@@ -3213,7 +3213,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004023+00:00"
+          "last_checked": "2026-12-20T10:48:26.872021+00:00"
         },
         {
           "source": "電機系公告",
@@ -3229,7 +3229,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004048+00:00"
+          "last_checked": "2026-12-20T10:48:26.872045+00:00"
         },
         {
           "source": "電機系公告",
@@ -3247,7 +3247,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004071+00:00"
+          "last_checked": "2026-12-20T10:48:26.872068+00:00"
         },
         {
           "source": "電機系公告",
@@ -3263,7 +3263,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004090+00:00"
+          "last_checked": "2026-12-20T10:48:26.872087+00:00"
         },
         {
           "source": "電機系公告",
@@ -3277,7 +3277,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004108+00:00"
+          "last_checked": "2026-12-20T10:48:26.872104+00:00"
         },
         {
           "source": "電機系公告",
@@ -3291,7 +3291,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004125+00:00"
+          "last_checked": "2026-12-20T10:48:26.872122+00:00"
         },
         {
           "source": "電機系公告",
@@ -3305,7 +3305,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004142+00:00"
+          "last_checked": "2026-12-20T10:48:26.872140+00:00"
         },
         {
           "source": "電機系公告",
@@ -3321,7 +3321,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004169+00:00"
+          "last_checked": "2026-12-20T10:48:26.872167+00:00"
         },
         {
           "source": "電機系公告",
@@ -3335,7 +3335,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004189+00:00"
+          "last_checked": "2026-12-20T10:48:26.872187+00:00"
         },
         {
           "source": "電機系公告",
@@ -3351,7 +3351,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004215+00:00"
+          "last_checked": "2026-12-20T10:48:26.872212+00:00"
         },
         {
           "source": "電機系公告",
@@ -3365,7 +3365,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004231+00:00"
+          "last_checked": "2026-12-20T10:48:26.872228+00:00"
         },
         {
           "source": "電機系公告",
@@ -3379,7 +3379,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004255+00:00"
+          "last_checked": "2026-12-20T10:48:26.872261+00:00"
         },
         {
           "source": "電機系公告",
@@ -3395,7 +3395,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004277+00:00"
+          "last_checked": "2026-12-20T10:48:26.872281+00:00"
         },
         {
           "source": "電機系公告",
@@ -3409,7 +3409,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:24.004292+00:00"
+          "last_checked": "2026-12-20T10:48:26.872297+00:00"
         },
         {
           "source": "電機系公告",
@@ -3427,14 +3427,14 @@
           "important_notes": [
             "費用"
           ],
-          "last_checked": "2026-12-20T04:56:24.004318+00:00"
+          "last_checked": "2026-12-20T10:48:26.872322+00:00"
         }
       ]
     },
     {
       "source": "教務處選課與學籍",
       "status": "ok",
-      "checked_at": "2026-12-20T04:56:29.112444+00:00",
+      "checked_at": "2026-12-20T10:48:31.636840+00:00",
       "count": 10,
       "records": [
         {
@@ -3459,7 +3459,7 @@
             }
           ],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.010891+00:00",
+          "last_checked": "2026-12-20T10:48:33.372074+00:00",
           "list_text": "2026-12-15 【課務組誠徵生活學習生1名】",
           "linked_pages": [],
           "attachment_texts": [],
@@ -3488,7 +3488,7 @@
             }
           ],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.011028+00:00",
+          "last_checked": "2026-12-20T10:48:33.372199+00:00",
           "list_text": "2026-09-10 敬請各教學單位檢視課程規畫表所列必修0學分課程，並依教育部來函配合修正。",
           "linked_pages": [],
           "attachment_texts": [],
@@ -3508,7 +3508,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.011129+00:00",
+          "last_checked": "2026-12-20T10:48:33.372309+00:00",
           "list_text": "2026-09-09 【臺灣國立大學系統】115-1學期跨校學分學程申請公告",
           "linked_pages": [],
           "attachment_texts": [],
@@ -3528,7 +3528,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.011227+00:00",
+          "last_checked": "2026-12-20T10:48:33.372408+00:00",
           "list_text": "2026-09-07 【調教室通知】因應綜合教學大樓1樓走廊裝修調教室通知~10/11",
           "linked_pages": [],
           "attachment_texts": [],
@@ -3549,7 +3549,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.011326+00:00",
+          "last_checked": "2026-12-20T10:48:33.372511+00:00",
           "list_text": "2026-09-04 【 施工通知】 9月3日至11月27日綜合教學大樓1樓走廊裝修通知",
           "linked_pages": [],
           "attachment_texts": [],
@@ -3569,7 +3569,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.011426+00:00",
+          "last_checked": "2026-12-20T10:48:33.372608+00:00",
           "list_text": "2026-05-04 【臺灣國立大學系統】115學年度跨校輔系、雙主修申請公告"
         },
         {
@@ -3587,7 +3587,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.011528+00:00",
+          "last_checked": "2026-12-20T10:48:33.372708+00:00",
           "list_text": "2025-06-09 （115.5.6更新完成）公告新版教學大綱－因應114學年度正式實施【學期16週】"
         },
         {
@@ -3604,7 +3604,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.011625+00:00",
+          "last_checked": "2026-12-20T10:48:33.372804+00:00",
           "list_text": "2024-04-25 【公告】轉知教育部來函說明專科以上課程安排規範，請查照並配合辦理。"
         },
         {
@@ -3621,7 +3621,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.011719+00:00",
+          "last_checked": "2026-12-20T10:48:33.372897+00:00",
           "list_text": "2023-09-21 【公告】本校與國內多所學校簽訂跨校選課合作協議書"
         },
         {
@@ -3638,7 +3638,7 @@
           "registration_links": [],
           "attachments": [],
           "important_notes": [],
-          "last_checked": "2026-12-20T04:56:31.011819+00:00",
+          "last_checked": "2026-12-20T10:48:33.372993+00:00",
           "list_text": "2026-12-10 【轉知】臺灣大專院校人工智慧學程聯盟(TAICA)講座-AI 之外的關鍵能力"
         }
       ]
