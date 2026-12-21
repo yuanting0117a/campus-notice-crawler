@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-20T23:32:50.680364+00:00",
+  "run_at": "2026-12-21T05:36:13.566784+00:00",
   "events": [
     {
       "source": "圖書館活動",
@@ -90,7 +90,7 @@
       "detail_pages_fetched": null,
       "internal_categories_crawled": null,
       "department_boards_crawled": null,
-      "attachment_count": 3
+      "attachment_count": 4
     }
   ],
   "transit": {
