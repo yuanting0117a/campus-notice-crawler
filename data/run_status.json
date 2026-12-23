@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-23T07:14:18.520504+00:00",
+  "run_at": "2026-12-23T14:54:29.661922+00:00",
   "events": [
     {
       "source": "圖書館活動",
@@ -9,14 +9,14 @@
     },
     {
       "source": "自主學習活動",
-      "status": "error",
+      "status": "empty",
       "count": 0,
-      "error": "HTTPSConnectionPool(host='selfstudy.nchu.edu.tw', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+      "error": null
     },
     {
       "source": "研習暨演講活動",
       "status": "ok",
-      "count": 20,
+      "count": 19,
       "error": null
     },
     {
