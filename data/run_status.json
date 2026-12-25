@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-25T02:33:46.358028+00:00",
+  "run_at": "2026-12-25T10:29:39.512401+00:00",
   "events": [
     {
       "source": "圖書館活動",
@@ -15,9 +15,9 @@
     },
     {
       "source": "研習暨演講活動",
-      "status": "ok",
+      "status": "stale_previous_data",
       "count": 18,
-      "error": null
+      "error": "HTTPSConnectionPool(host='psfcost.nchu.edu.tw', port=443): Max retries exceeded with url: /registration/index/actlist.jsp (Caused by NameResolutionError(\"HTTPSConnection(host='psfcost.nchu.edu.tw', port=443): Failed to resolve 'psfcost.nchu.edu.tw' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "source": "學校最新公告",
@@ -27,15 +27,15 @@
     },
     {
       "source": "生涯發展與實習",
-      "status": "ok",
+      "status": "stale_previous_data",
       "count": 50,
-      "error": null
+      "error": "HTTPSConnectionPool(host='www.osa.nchu.edu.tw', port=443): Max retries exceeded with url: /osa/cdc/sys/modules/tadnews/index.php (Caused by NameResolutionError(\"HTTPSConnection(host='www.osa.nchu.edu.tw', port=443): Failed to resolve 'www.osa.nchu.edu.tw' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "source": "國際交流與交換",
-      "status": "ok",
+      "status": "stale_previous_data",
       "count": 2,
-      "error": null
+      "error": "HTTPSConnectionPool(host='oia.nchu.edu.tw', port=443): Max retries exceeded with url: /index.php/zh/ (Caused by NameResolutionError(\"HTTPSConnection(host='oia.nchu.edu.tw', port=443): Failed to resolve 'oia.nchu.edu.tw' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "source": "宿舍公告",
